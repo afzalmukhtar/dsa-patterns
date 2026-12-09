@@ -1,166 +1,370 @@
 # 05. HashMap & Frequency Map
 
-> **Status:** 🔄 In Progress | **Solved:** 8
-
-**The Big Idea in One Sentence:** Instead of searching through a messy pile over and over, give every item a labeled cubby so you can find it instantly.
+> **Think of it like this:** Instead of digging through one giant messy box over and over, sort your stuff into **labeled crates** so you can grab what you need on the **very first try**.
 
 ---
 
-## 1. The Everyday Analogy: Speed-Dial Contacts vs. Flipping Through a Notebook
+## 1. The Story: The Mystery Fruit Crate
 
-Imagine you write down 500 phone numbers on random pages of a blank notebook. Every time you want to call your friend Maya, you have to flip page by page from page 1 until you spot her name. That is exhausting!
+Imagine you have **one giant closed crate** filled with 99 oranges and **1 single lime**. You cannot see inside.
 
-Now imagine you save Maya on Speed Dial. You press one button, and you reach her immediately—whether you have 5 contacts or 5,000 contacts.
+Someone tells you: **"Quick, get me a lime!"**
 
-A **HashMap** (called a `dict` in Python) is Speed Dial for your data:
-- **Key** = The label on the cubby (e.g., `"Maya"`, or the number `7`)
-- **Value** = What is inside the cubby (e.g., her phone number, its index, or how many times we saw it)
+What happens?
+* You reach in → pull out an orange 🍊. Nope.
+* Reach in again → orange 🍊. Nope.
+* Reach in again → orange 🍊. Nope.
+* In the **worst case**, you have to pull out **all 99 oranges** before you finally touch that 1 lime at the bottom!
+
+### Now, what is the smarter way?
+Use **two labeled crates** instead of one mixed crate:
+* Crate 1 has a big sticker: **`🍊 ORANGES`**
+* Crate 2 has a big sticker: **`🍋 LIMES`**
+
+Now when someone says **"Get me a lime!"**, you don't search at all. You walk straight to the **`🍋 LIMES`** crate and grab one instantly!
 
 ```mermaid
 flowchart LR
-  subgraph Slow["❌ Without HashMap (Searching a Messy Pile)"]
-    direction LR
-    P1["Check item 1"] --> P2["Check item 2"] --> P3["Check item 3"] --> P4["...Check item 500"]
-  end
-  subgraph Fast["✅ With HashMap (Labeled Speed-Dial Cubbies)"]
-    direction LR
-    K["Ask for Key: 'apple'"] --> H["Jump straight to Cubby #4"] --> V["Get Value: 3 immediately!"]
-  end
+    subgraph Bad["❌ One Giant Messy Crate (Slow!)"]
+        direction LR
+        M["📦 Mystery Box<br/>🍊🍊🍊🍊...🍋"] -->|"Check 1 by 1"| Slow["Might empty the<br/>WHOLE box!"]
+    end
+
+    subgraph Good["✅ Labeled Crates = HashMap (Instant!)"]
+        direction LR
+        Ask["'Give me a 🍋!'"] -->|"Look at the label"| Crate2["📦 Label: 🍋 LIMES<br/>Grab immediately!"]
+    end
 ```
 
----
-
-## 2. How It Solves Problems: The "Sticky Note" Trick
-
-Suppose you are given `[2, 7, 11, 15]` and asked: *"Which two numbers add up to 9?"*
-
-Instead of comparing every number with every other number, walk through the list once with a sticky-note pad (your HashMap):
-
-| Step | Current Number | Needed Partner (`9 - num`) | On Sticky Pad (`seen`)? | Action |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | `2` (index `0`) | `7` | No (`{}`) | Write `2 -> 0` on sticky pad |
-| 2 | `7` (index `1`) | `2` | **Yes!** (`seen[2] = 0`) | Return `[0, 1]` |
-
-You never had to look backward! Your sticky pad remembered everything for you.
+**That labeled-crate system is a HashMap!**
+*(In Python, a HashMap is called a **dictionary**, written with curly braces `{}`.)*
 
 ---
 
-## 3. The 4 Ways You Will Use This Pattern (Easy → Hard)
+## 2. How Counting Works: The Weighing Scales Analogy
+
+Now suppose you have a mixed crate of **apples 🍎, oranges 🍊, limes 🍋, and mangoes 🥭**, and your boss asks:
+**"How many of each fruit (or what is the total weight of each fruit) do we have?"**
+
+Here is what you do:
+1. Set up empty **weighing scales** on a table—each with a label:
+   * `🍎 Apple Scale`
+   * `🍊 Orange Scale`
+   * `🍋 Lime Scale`
+   * `🥭 Mango Scale`
+2. Pull fruits out of the messy crate **one by one**:
+   * Pull out an `🍎` → drop it on the **Apple Scale**.
+   * Pull out an `🍊` → drop it on the **Orange Scale**.
+   * Pull out another `🍎` → drop it on the **Apple Scale** (it goes up!).
+   * Keep going until the crate is completely empty.
+3. Done! Now if anyone asks **"How much do the limes weigh?"**, you just glance at the **Lime Scale**!
 
 ```mermaid
 flowchart TD
-  HM["HashMap / Set Toolbox"]
-  HM --> A["1. Duplicate Detector (Set)<br/>'Have I seen this before?'"]
-  HM --> B["2. Partner Finder (Dict)<br/>'Where was target - num?'"]
-  HM --> C["3. Tally Counter (Counter)<br/>'How many of each item?'"]
-  HM --> D["4. Team Buckets (Grouping)<br/>'Put matching items in the same box'"]
+    Crate["📦 Messy Fruit Crate<br/>🍎 🍊 🍎 🍋 🥭 🍎 🍊"] -->|"Pick 1 fruit at a time<br/>(Empty crate ONCE!)"| Sort{"What fruit<br/>is in my hand?"}
+    Sort -->|"🍎"| S1["⚖️ Apple Scale<br/><b>Count: 3</b>"]
+    Sort -->|"🍊"| S2["⚖️ Orange Scale<br/><b>Count: 2</b>"]
+    Sort -->|"🍋"| S3["⚖️ Lime Scale<br/><b>Count: 1</b>"]
+    Sort -->|"🥭"| S4["⚖️ Mango Scale<br/><b>Count: 1</b>"]
 ```
 
-### Flavor 1: The Bouncer's Guest List (`set`)
-A `set` is a HashMap that only stores names, not extra values.
-- **Example ([217. Contains Duplicate](./problems/217-contains-duplicate.md)):** Check if `[4, 1, 9, 4]` has duplicates.
-- Walk left to right: add `4`, add `1`, add `9`... when you see the second `4`, it is already on the list → return `True`!
+You only touched every fruit **once**, and now you know every single answer immediately!
 
-### Flavor 2: The Partner Finder (`value → index`)
-- **Example ([1. Two Sum](./problems/1-two-sum.md)):** Store `{number: index}` as you walk. Before writing down the current number, check if `target - current` is already written down.
+---
 
-### Flavor 3: The Inventory Tally (`item → count`)
-- **Example ([242. Valid Anagram](./problems/242-valid-anagram.md)):** Are `"listen"` and `"silent"` made of the exact same letters?
-- Count every letter in both words. If both inventory sheets match, they are anagrams!
+## 3. Let's Solve 3 Real Problems Together (Interactive!)
 
-### Flavor 4: Sorting Laundry Into Baskets (`group_label → list of items`)
-- **Example ([49. Group Anagrams](./problems/49-group-anagrams.md)):** Group `["eat", "tea", "tan", "ate", "nat", "bat"]` into anagram families.
-- **The Secret:** If you sort the letters of `"eat"`, `"tea"`, and `"ate"`, they all become `"aet"`. Use `"aet"` as the label on the laundry basket!
+Click each step below to watch the labeled crates solve real interview problems.
+
+### Problem 1 (Easy): Find the Most Frequent Number
+**Question:** Given `[4, 2, 4, 9, 4, 2]`, which number appears the most times?
+
+**How to think about it:** Literally the **weighing scales**! Put each number on its own labeled scale, then look for the heaviest scale.
+
+<table>
+  <thead>
+    <tr>
+      <th>Number Pulled</th>
+      <th>⚖️ Scale <code>4</code></th>
+      <th>⚖️ Scale <code>2</code></th>
+      <th>⚖️ Scale <code>9</code></th>
+      <th>Heaviest So Far</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>4</code></td>
+      <td><b>1</b></td>
+      <td>0</td>
+      <td>0</td>
+      <td><code>4</code> (1)</td>
+    </tr>
+    <tr>
+      <td><code>2</code></td>
+      <td>1</td>
+      <td><b>1</b></td>
+      <td>0</td>
+      <td><code>4</code> (1)</td>
+    </tr>
+    <tr>
+      <td><code>4</code></td>
+      <td><b>2</b></td>
+      <td>1</td>
+      <td>0</td>
+      <td><code>4</code> (2)</td>
+    </tr>
+    <tr>
+      <td><code>9</code></td>
+      <td>2</td>
+      <td>1</td>
+      <td><b>1</b></td>
+      <td><code>4</code> (2)</td>
+    </tr>
+    <tr>
+      <td><code>4</code></td>
+      <td><b>3</b></td>
+      <td>1</td>
+      <td>1</td>
+      <td><b><code>4</code> (3) 🏆</b></td>
+    </tr>
+    <tr>
+      <td><code>2</code></td>
+      <td>3</td>
+      <td><b>2</b></td>
+      <td>1</td>
+      <td><b><code>4</code> (3) 🏆</b></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+### Problem 2 (Classic): Two Sum — The "Missing Puzzle Piece" Trick
+**Question:** Given `[2, 7, 11, 15]` and a target of **`9`**, find the positions of two numbers that add up to `9`.
+
+**The Secret Idea:**
+Imagine you want two puzzle pieces that add up to **`9`**.
+Every time you pick up a piece from the crate, ask **one simple question**:
+> **"What missing piece do I need to reach 9? (`missing = 9 - current`) Have I already put that missing piece on my table?"**
+
+* If **YES** → Grab it! You win! 🎉
+* If **NO** → Place your current piece on its labeled spot on the table (with a sticky note showing its index) and move to the next piece!
+
+<details>
+  <summary><b>👆 Click here to step through [2, 7, 11, 15] for Target = 9</b></summary>
+  <br/>
+  <table>
+    <thead>
+      <tr>
+        <th>Step</th>
+        <th>Piece in Hand</th>
+        <th>Missing Piece Needed (<code>9 - piece</code>)</th>
+        <th>Is Missing Piece on My Table?</th>
+        <th>What I Do</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>1</b></td>
+        <td><code>2</code> (spot 0)</td>
+        <td><code>9 - 2 = 7</code></td>
+        <td>❌ No (Table is empty)</td>
+        <td>Put <code>2 → spot 0</code> on my labeled table</td>
+      </tr>
+      <tr>
+        <td><b>2</b></td>
+        <td><code>7</code> (spot 1)</td>
+        <td><code>9 - 7 = 2</code></td>
+        <td>✅ <b>YES!</b> <code>2</code> is at spot 0!</td>
+        <td>🎉 Match found! Return <code>[0, 1]</code>!</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+Notice you **never** had to go back and re-check old numbers! Your labeled table remembered them for you.
+
+---
+
+### Problem 3 (Medium): Group Anagrams — Matching Laundry Baskets
+**Question:** Group words made of the exact same letters: `["eat", "tea", "tan", "ate", "nat", "bat"]`.
+
+**The Secret Idea:**
+If you put the letters of `"eat"`, `"tea"`, and `"ate"` in alphabetical order, **all three spell `"aet"`**!
+So `"aet"` becomes the **sticker on the crate**!
 
 ```mermaid
 flowchart LR
-  W1["'eat'"] --> B1["Basket 'aet'<br/>['eat', 'tea', 'ate']"]
-  W2["'tea'"] --> B1
-  W3["'ate'"] --> B1
-  W4["'tan'"] --> B2["Basket 'ant'<br/>['tan', 'nat']"]
-  W5["'nat'"] --> B2
-  W6["'bat'"] --> B3["Basket 'abt'<br/>['bat']"]
+    W1["'eat' → sort → 'aet'"] --> B1["📦 Crate 'aet'<br/>['eat', 'tea', 'ate']"]
+    W2["'tea' → sort → 'aet'"] --> B1
+    W3["'ate' → sort → 'aet'"] --> B1
+    W4["'tan' → sort → 'ant'"] --> B2["📦 Crate 'ant'<br/>['tan', 'nat']"]
+    W5["'nat' → sort → 'ant'"] --> B2
+    W6["'bat' → sort → 'abt'"] --> B3["📦 Crate 'abt'<br/>['bat']"]
 ```
 
 ---
 
-## 4. Simple Copy-Paste Python Templates
+## 4. WAIT! When Do You NOT Need a HashMap? (The Conveyor Belt Rule)
 
-### Template 1: Check for Duplicates (`set`)
-```python
-def has_duplicate(nums: list[int]) -> bool:
-    seen = set()
-    for num in nums:
-        if num in seen:   # Already on our list?
-            return True
-        seen.add(num)     # Add to list
-    return False
+This is what separates beginners from pros! **Do NOT blindly throw a HashMap at every problem.** Look at the constraints first!
+
+### The Sorted Conveyor Belt Story
+Remember our fruit weighing example? We needed **4 separate weighing scales** because the crate was **messy and mixed up** (`🍎 🍊 🍎 🍋 🍎`).
+
+Now imagine a neat factory **conveyor belt** where the boss promises:
+> **"The items are SORTED! All apples will come first, then all oranges, then all limes!"**
+
+```mermaid
+flowchart LR
+    Belt["🏭 Sorted Conveyor Belt:<br/>🍎 🍎 🍎  ➡️  🍊 🍊  ➡️  🍋 🍋 🍋 🍋"] -->|"Only ONE scale needed!"| OneScale["⚖️ Single Reusable Scale<br/>1. Weigh all 🍎 → Print 3 → Reset to 0!<br/>2. Weigh all 🍊 → Print 2 → Reset to 0!<br/>3. Weigh all 🍋 → Print 4 → Done!"]
 ```
 
-### Template 2: Find a Partner (Two Sum Style)
+Look what just happened!
+Because the belt is **ordered**, once the first `🍊` shows up, you know **you will NEVER see another `🍎` again!**
+So you only need **ONE single scale** instead of buying a table full of scales!
+
+### Quick Decision Guide: HashMap or Not?
+
+```mermaid
+flowchart TD
+    Start{"What does the input look like?"}
+    Start -->|"Messy / Unsorted<br/>(Random order)"| NeedHM["✅ USE A HASHMAP!<br/>(Labeled crates give instant lookup)"]
+    Start -->|"Already Sorted<br/>(Ascending / Descending)"| NoHM["🛑 Probably DON'T need a HashMap!<br/>Use a single counter, Two Pointers,<br/>or Binary Search to save space!"]
+```
+
+<details>
+  <summary><b>🧠 Mini Quiz: Should you use a HashMap here? (Click to test yourself!)</b></summary>
+  <br/>
+  <table>
+    <thead>
+      <tr>
+        <th>Situation</th>
+        <th>Use HashMap?</th>
+        <th>Why?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>Unsorted</b> array, find two numbers that add to <code>9</code> (need original indices)</td>
+        <td>✅ <b>YES</b></td>
+        <td>Data is messy and you can't sort it (sorting ruins original indices).</td>
+      </tr>
+      <tr>
+        <td><b>Sorted</b> array, find two numbers that add to <code>9</code></td>
+        <td>❌ <b>NO</b></td>
+        <td>Use <b>Two Pointers</b> (left & right hands) — uses ZERO extra crates!</td>
+      </tr>
+      <tr>
+        <td><b>Sorted</b> array, remove duplicates</td>
+        <td>❌ <b>NO</b></td>
+        <td>Duplicates are sitting right next to each other (like the conveyor belt)! Just compare with the previous item.</td>
+      </tr>
+      <tr>
+        <td><b>Unsorted</b> list of words, count how often each word appears</td>
+        <td>✅ <b>YES</b></td>
+        <td>Words arrive in random order, so you need a weighing scale per unique word.</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+---
+
+## 5. Simple Python Code (Just Like the Story)
+
+### Pattern A: Weighing Scales (Count Frequencies)
 ```python
-def find_pair(nums: list[int], target: int) -> list[int]:
-    seen = {}  # Stores {number: index}
+def most_frequent(nums: list[int]) -> int:
+    scales = {}  # Our empty table of weighing scales (dictionary)
+
+    # Empty the crate ONE item at a time
+    for num in nums:
+        # Put 'num' on its labeled scale (start at 0 if it's a brand-new scale)
+        scales[num] = scales.get(num, 0) + 1
+
+    # Return the label of the heaviest scale
+    return max(scales, key=scales.get)
+```
+
+### Pattern B: Missing Puzzle Piece (`Two Sum`)
+```python
+def two_sum(nums: list[int], target: int) -> list[int]:
+    table = {}  # Stores {number: its_index}
+
     for i, num in enumerate(nums):
-        partner = target - num
-        if partner in seen:  # 1. Check BEFORE saving current number
-            return [seen[partner], i]
-        seen[num] = i        # 2. Save current number & its index
+        missing = target - num          # What piece do I need?
+        if missing in table:            # Is it already in its labeled crate?
+            return [table[missing], i]  # Found both!
+        table[num] = i                  # Otherwise, put current piece on table
+
     return []
 ```
 
-### Template 3: Count Frequencies & Group Items
+### Pattern C: Matching Laundry Baskets (`Group Anagrams`)
 ```python
-from collections import Counter, defaultdict
+from collections import defaultdict
 
-# Count how often each item appears:
-counts = Counter(["a", "b", "a"])  # Result: {'a': 2, 'b': 1}
+def group_anagrams(words: list[str]) -> list[list[str]]:
+    crates = defaultdict(list)  # Auto-creates an empty crate for any new label
 
-# Group items into baskets:
-baskets = defaultdict(list)
-for word in ["eat", "tea", "bat"]:
-    label = "".join(sorted(word))  # "aet" for both "eat" and "tea"
-    baskets[label].append(word)
+    for word in words:
+        label = "".join(sorted(word))  # "eat" -> "aet"
+        crates[label].append(word)     # Drop word into crate "aet"
+
+    return list(crates.values())
 ```
 
 ---
 
-## 5. Clue → Pattern Cheat Sheet
+## 6. Your Practice Ladder (Easy → Hard)
 
-| Problem Clue | Pattern / Tool | Why |
-| :--- | :--- | :--- |
-| "Have I seen this before?" / "Contains duplicate" | `set` | Instant $O(1)$ membership lookup |
-| "Find two numbers that sum to target" | `dict` (`value -> index`) | Look up `target - num` in $O(1)$ |
-| "Count occurrences" / "Valid anagram" / "Top K frequent" | `Counter` / `dict` | Tally exact frequency of every item |
-| "Group matching items together" | `defaultdict(list)` | Bucket items under a shared canonical key |
-| "Subarray sum equals K" | Prefix Sum + `dict` | Count earlier prefix sums matching `curr_sum - k` |
-
----
-
-## 6. Beginner Traps to Avoid
-
-- **Checking AFTER Saving:** In Two Sum, always check `if partner in seen` **before** doing `seen[num] = i`. Otherwise, if `target = 6` and `num = 3`, a number will falsely pair with itself!
-- **Using a `list` as a Dictionary Key:** Python forbids lists as dictionary keys because lists can change (`TypeError: unhashable type: 'list'`). Always convert a list to a `tuple` or `str` first!
+1. [217. Contains Duplicate](./problems/217-contains-duplicate.md) — *Put items in a crate; stop if an item already has a twin inside*
+2. [242. Valid Anagram](./problems/242-valid-anagram.md) — *Weigh the letters of both words and check if the scales match*
+3. [1. Two Sum](./problems/1-two-sum.md) — *The Missing Puzzle Piece trick*
+4. [136. Single Number](./problems/136-single-number.md) — *Compare HashMap scales vs. zero-space trick*
+5. [49. Group Anagrams](./problems/49-group-anagrams.md) — *Sorted-letter laundry crates*
+6. [347. Top K Frequent Elements](./problems/347-top-k-frequent-elements.md) — *Find the top K heaviest scales*
+7. [128. Longest Consecutive Sequence](./problems/128-longest-consecutive-sequence.md) — *Put everything in labeled crates so you can check `num + 1` instantly*
+8. [560. Subarray Sum Equals K](./problems/560-subarray-sum-equals-k.md) — *Missing piece trick combined with running totals*
 
 ---
 
-## 7. Your Practice Ladder (Easy → Hard)
+## 7. Time & Space Explained Simply (The Big Trade-Off!)
 
-Work through the files in `./problems/` in this exact order:
+Now let's put the official Big-O names onto our **Fruit Crate & Weighing Scales** story:
 
-1. [217. Contains Duplicate](./problems/217-contains-duplicate.md) ([Sol](./problems/217-contains-duplicate.py)) — Warm-up with a set
-2. [242. Valid Anagram](./problems/242-valid-anagram.md) ([Sol](./problems/242-valid-anagram.py)) — Compare two letter inventories
-3. [1. Two Sum](./problems/1-two-sum.md) ([Sol](./problems/1-two-sum.py)) — The classic sticky-note partner lookup
-4. [136. Single Number](./problems/136-single-number.md) ([Sol](./problems/136-single-number.py)) — Counting vs. zero-memory tricks
-5. [49. Group Anagrams](./problems/49-group-anagrams.md) ([Sol](./problems/49-group-anagrams.py)) — Sorting words into labeled baskets
-6. [347. Top K Frequent Elements](./problems/347-top-k-frequent-elements.md) ([Sol](./problems/347-top-k-frequent-elements.py)) — Count frequencies, then bucket by count
-7. [128. Longest Consecutive Sequence](./problems/128-longest-consecutive-sequence.md) ([Sol](./problems/128-longest-consecutive-sequence.py)) — Smart set lookup without sorting
-8. [560. Subarray Sum Equals K](./problems/560-subarray-sum-equals-k.md) ([Sol](./problems/560-subarray-sum-equals-k.py)) — Combine Prefix Sum + HashMap
+<table>
+  <thead>
+    <tr>
+      <th>Concept</th>
+      <th>What It Means in Our Fruit Story</th>
+      <th>Big-O Name</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Reaching into a labeled crate</b></td>
+      <td>You walk straight to the <code>🍋 LIMES</code> crate — 1 grab, no searching!</td>
+      <td><b><code>O(1)</code></b> (Instant!)</td>
+    </tr>
+    <tr>
+      <td><b>Emptying the whole crate once</b></td>
+      <td>If there are <code>N</code> fruits in the crate, you pick up each fruit <b>exactly once</b> (<code>N</code> steps total).</td>
+      <td><b><code>O(N)</code> Time</b></td>
+    </tr>
+    <tr>
+      <td><b>Buying separate weighing scales</b></td>
+      <td>In the worst case, all <code>N</code> fruits are different kinds, so you need <b><code>N</code> separate scales</b> on your table!</td>
+      <td><b><code>O(N)</code> Space</b></td>
+    </tr>
+    <tr>
+      <td><b>Sorted Conveyor Belt (no HashMap)</b></td>
+      <td>You only need <b>1 single scale</b> for the whole job!</td>
+      <td><b><code>O(1)</code> Space</b></td>
+    </tr>
+  </tbody>
+</table>
 
----
-
-## 8. Why It's Fast (Time & Space Complexity)
-
-- **Without a HashMap (Brute Force):** For every item, you scan the rest of the list to find a match. If the list has $n$ items, that takes up to $n \times n$ checks $\rightarrow$ $O(n^2)$ time.
-- **With a HashMap:** Jumping straight to a labeled cubby takes $O(1)$ (instant) time on average. Doing that once per item across $n$ items takes $O(n)$ time.
-- **The Trade-Off (Space):** You have to buy the cabinet of cubbies! Storing up to $n$ items in your map uses $O(n)$ extra memory (space).
+> **The Golden Trade-Off of a HashMap:**
+> A HashMap is **super fast (`O(N)` time instead of searching again and again in `O(N²)`)**, **BUT** it costs you **extra table space (`O(N)` space)** for all those crates and scales!
