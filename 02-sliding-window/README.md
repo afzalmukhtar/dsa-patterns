@@ -1,168 +1,189 @@
 # 02. Sliding Window
 
-> **Think of it like this:** When checking groups of items sitting **side-by-side**, don't recount the whole group from scratch every time you move one step—just **drop the item falling off the back** and **add the new item stepping in the front**!
+> **Think of it like this:** Never recount the whole group from scratch! Slide a **cardboard cutout window** 1 step to the right—just **ADD the 1 new item entering on the right** and **SUBTRACT the 1 old item leaving on the left**!
 
 ---
 
-## 1. Story 1: The Cardboard Cutout Window (Fixed Size)
+## 1. Story 1: The Cardboard Candy Frame (Fixed-Size Window)
 
-Imagine a row of **6 candy jars** on a kitchen counter, each labeled with how many jellybeans are inside:
+Imagine 6 bowls of candy lined up on a table: `[ 2, 1, 5, 1, 3, 2 ]`.
+You are allowed to pick **any 3 bowls sitting right next to each other** (`k = 3`), and you want the **most candy**!
 
-`[ 2,  1,  5,  1,  3,  2 ]`
+### The Slow Way (Recounting Everything!)
+* Count bowls `0, 1, 2`: `2 + 1 + 5 = 8`.
+* Now slide over and recount `1, 2, 3` from scratch: `1 + 5 + 1 = 7`.
+* Hey! You just recounted `1 + 5` ALL OVER AGAIN! Imagine if the window was 10,000 bowls wide—recounting 9,999 overlapping bowls every step would take forever!
 
-Your friend says: **"Find 3 jars sitting RIGHT NEXT TO EACH OTHER that hold the most jellybeans!"**
+### The Smart Way (The Sliding Cardboard Frame!)
+Cut a hole of size `3` in a piece of cardboard and lay it over the first 3 bowls: `[ 2, 1, 5 ]` → **Total = `8`**.
 
-### The Slow Way (Recounting Everything)
-* Look at jars 1, 2, 3 → count `2 + 1 + 5 = 8`.
-* Shift over 1 jar → count `1 + 5 + 1 = 7`.
-* Shift over 1 jar → count `5 + 1 + 3 = 9`.
-*(If your window was 1,000 jars wide, recounting 1,000 jars every single step would take forever!)*
-
-### The Smart Way (The Cardboard Cutout!)
-Cut a **3-jar hole** in a piece of cardboard and lay it over the first 3 jars:
+Now slide the cardboard frame **1 inch to the right**:
+* Which bowl **fell out** on the left? **`2`** → Subtract `2`!
+* Which bowl **stepped in** on the right? **`1`** → Add `1`!
+* New total = `8 - 2 + 1 = 7`! **Only TWO tiny operations**, even if the window holds 1,000,000 bowls!
 
 ```mermaid
 flowchart LR
-    subgraph Step1["Window Position 1:  Sum = 8"]
-        direction LR
-        A1["<b>[ 🍬 2 ]</b>"] --- A2["<b>[ 🍬 1 ]</b>"] --- A3["<b>[ 🍬 5 ]</b>"] --- A4["🍬 1"] --- A5["🍬 3"]
-    end
-
-    subgraph Step2["Slide cardboard 1 step right!"]
-        direction LR
-        B1["🍬 2<br/>👋 <b>Drops out (-2)</b>"] --- B2["<b>[ 🍬 1 ]</b><br/>Stayed!"] --- B3["<b>[ 🍬 5 ]</b><br/>Stayed!"] --- B4["<b>[ 🍬 1 ]</b><br/>🆕 <b>Slides in (+1)</b>"] --- B5["🍬 3"]
-    end
-
-    Step1 -->|"Don't recount 1 + 5!<br/>Just: 8 - 2 + 1 = 7!"| Step2
+    W1["Frame 1:<br/><b>[ 2, 1, 5 ]</b> , 1 , 3 , 2<br/>Sum = <b>8</b>"] -->|"Slide 1 step right:<br/>➖ Drop 2 (left)<br/>➕ Add 1 (right)"| W2["Frame 2:<br/>2 , <b>[ 1, 5, 1 ]</b> , 3 , 2<br/>Sum = 8 - 2 + 1 = <b>7</b>"]
+    W2 -->|"Slide 1 step right:<br/>➖ Drop 1 (left)<br/>➕ Add 3 (right)"| W3["Frame 3:<br/>2 , 1 , <b>[ 5, 1, 3 ]</b> , 2<br/>Sum = 7 - 1 + 3 = <b>9 🏆</b>"]
 ```
-
-**Look at jars `1` and `5`!** They NEVER left the cardboard frame!
-Why add them all over again?
-1. Subtract the jar that slipped out the left (`- 2`).
-2. Add the new jar that entered on the right (`+ 1`).
-3. Done in **2 tiny math steps**, even if the window is a million jars wide!
 
 ---
 
-## 2. Story 2: The Hungry Caterpillar (Variable Size)
+## 2. Story 2: The Hungry Caterpillar (Variable-Size Window)
 
-What if the problem **doesn't** tell you the window size?
-Suppose you have a line of fruit candies: `🍓 🍌 🍇 🍌 🥝` and you want the **longest streak with NO duplicate flavors**!
+What if the problem does **NOT** tell you the window size `k`? Instead, it asks for the **LONGEST** or **SHORTEST** valid stretch (like *"longest word piece with NO duplicate letters"*)!
 
-Imagine a **stretchy caterpillar** crawling across the candies:
-1. **Head (`right`) stretches forward** to eat the next candy.
-2. **Check tummy:** Is everything inside still allowed?
-   * **Happy tummy?** Measure how long the caterpillar is!
-   * **Tummy ache (duplicate flavor!)?** Pull the **Tail (`left`)** forward, spitting out candies from the back until the tummy ache goes away!
+Picture a **Hungry Caterpillar** crawling from left to right across the letters:
+1. **Eat (`right` stretches forward):** The caterpillar's head chomps the next letter on the right.
+2. **Tummy Ache? (`while` rule is broken):** Uh oh! It ate a duplicate letter (or ate too much sum)!
+3. **Shrink (`left` pulls forward):** It pulls its tail forward—spitting out letters from the left—**until its tummy feels fine again!**
+4. **Measure:** Record the caterpillar's length (`right - left + 1`) and keep crawling!
 
 ```mermaid
-flowchart TD
-    Start["🐛 Caterpillar crawls right:<br/>Head eats next candy (right += 1)"] --> Check{"Did eating this break<br/>the rule? (Tummy ache?)"}
-    Check -->|"❌ YES! Rule broken!"| Shrink["Pull Tail forward (left += 1)<br/>spit out back candy until rule is fixed!"]
+flowchart LR
+    Eat["🐛 1. EXPAND HEAD<br/>right += 1<br/>(Eat next item)"] --> Check{"🤕 Tummy ache?<br/>(Rule broken?)"}
+    Check -->|"YES! Shrink tail!"| Shrink["🐛 2. SHRINK TAIL<br/>left += 1<br/>(Drop left item until OK)"]
     Shrink --> Check
-    Check -->|"✅ NO! Tummy is happy!"| Record["📏 Measure caterpillar length:<br/>right - left + 1"]
+    Check -->|"NO! Healthy!"| Save["📏 3. UPDATE BEST<br/>Record window length!"]
+    Save --> Eat
 ```
 
 ---
 
-## 3. Let's Solve 3 Real Problems Together (Interactive!)
+## 3. ICONIC PROBLEM: Best Time to Buy & Sell Stock (`121`)
 
-### Problem 1 (Easy): Best 3 Neighboring Jars (Cardboard Cutout)
-**Question:** In `[2, 1, 5, 1, 3, 2]`, what is the maximum sum of any **3 jars side-by-side**?
+> **The Analogy: The Time-Traveler's Lemonade Stand!**
+> You have a time machine showing daily stock prices: `[ 7, 1, 5, 3, 6, 4 ]`.
+> You may **buy ONCE** on an earlier day (`buy`) and **sell ONCE** on a later day (`sell`). Maximize your profit!
+
+Watch how this is literally a **2-pointer sliding window**:
+* **`buy` (Left hand):** The **CHEAPEST price** you have seen so far.
+* **`sell` (Right hand):** Today's price (walking day by day from left to right).
+
+At every new day (`sell`), ask ONE question:
+1. **Is today CHEAPER than my current `buy` price?**
+   * If **YES** (e.g., price dropped from `$7` to `$1`) → Why on earth would you ever buy at `$7` when you can buy at `$1`?! **Teleport `buy` directly to today (`buy = sell`)!**
+2. **Otherwise (today is higher than `buy`):**
+   * Check your profit (`price[sell] - price[buy]`) and remember the biggest profit!
+
+```mermaid
+flowchart LR
+    D0["Day 0: $7<br/>Buy=$7"] -->|"Drops to $1!<br/>Teleport Buy here!"| D1["Day 1: <b>$1 (Buy!)</b>"]
+    D1 --> D2["Day 2: $5<br/>Profit = $4"]
+    D2 --> D3["Day 3: $3<br/>Profit = $2"]
+    D3 --> D4["Day 4: <b>$6 (Sell!)</b><br/>Profit = <b>$5 🏆</b>"]
+    D4 --> D5["Day 5: $4<br/>Profit = $3"]
+```
 
 <details>
-  <summary><b>👆 Click here to slide the cardboard window across all jars</b></summary>
+  <summary><b>👆 Click here to trace Stock Prices [7, 1, 5, 3, 6, 4] day by day</b></summary>
   <br/>
   <table>
     <thead>
       <tr>
-        <th>Window Sees</th>
-        <th>Smart Math</th>
-        <th>Current Sum</th>
-        <th>Best So Far</th>
+        <th>Day (<code>sell</code>)</th>
+        <th>Today's Price</th>
+        <th>Cheapest Buy Seen (<code>buy</code>)</th>
+        <th>Action</th>
+        <th>Best Profit So Far</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><code><b>[ 2, 1, 5 ]</b> 1, 3, 2</code></td>
-        <td>First window: <code>2 + 1 + 5</code></td>
-        <td><code>8</code></td>
-        <td><code>8</code></td>
+        <td><b>Day 0</b></td>
+        <td><code>$7</code></td>
+        <td><code>$7</code></td>
+        <td>Start here</td>
+        <td><code>$0</code></td>
       </tr>
       <tr>
-        <td><code>2 <b>[ 1, 5, 1 ]</b> 3, 2</code></td>
-        <td><code>8 - 2 + 1</code></td>
-        <td><code>7</code></td>
-        <td><code>8</code></td>
+        <td><b>Day 1</b></td>
+        <td><code>$1</code></td>
+        <td><b><code>$1</code></b></td>
+        <td>Cheaper than $7! Move <code>buy</code> to Day 1!</td>
+        <td><code>$0</code></td>
       </tr>
       <tr>
-        <td><code>2, 1 <b>[ 5, 1, 3 ]</b> 2</code></td>
-        <td><code>7 - 1 + 3</code></td>
-        <td><code>9</code></td>
-        <td><b><code>9</code> 🏆</b></td>
+        <td><b>Day 2</b></td>
+        <td><code>$5</code></td>
+        <td><code>$1</code></td>
+        <td>Profit = <code>5 - 1 = $4</code></td>
+        <td><code>$4</code></td>
       </tr>
       <tr>
-        <td><code>2, 1, 5 <b>[ 1, 3, 2 ]</b></code></td>
-        <td><code>9 - 5 + 2</code></td>
-        <td><code>6</code></td>
-        <td><b><code>9</code> 🏆</b></td>
+        <td><b>Day 3</b></td>
+        <td><code>$3</code></td>
+        <td><code>$1</code></td>
+        <td>Profit = <code>3 - 1 = $2</code></td>
+        <td><code>$4</code></td>
+      </tr>
+      <tr>
+        <td><b>Day 4</b></td>
+        <td><code>$6</code></td>
+        <td><code>$1</code></td>
+        <td>Profit = <code>6 - 1 = <b>$5</b></code></td>
+        <td><b><code>$5</code> 🏆</b></td>
+      </tr>
+      <tr>
+        <td><b>Day 5</b></td>
+        <td><code>$4</code></td>
+        <td><code>$1</code></td>
+        <td>Profit = <code>4 - 1 = $3</code></td>
+        <td><b><code>$5</code> 🏆</b></td>
       </tr>
     </tbody>
   </table>
+  <p><b>Note:</b> Compare this with <b>Stock II (<code>122</code>)</b> in the <b>Greedy README</b> — in Stock I you can only make 1 trade; in Stock II you can buy &amp; sell as many times as you want!</p>
 </details>
 
 ---
 
-### Problem 2 (Medium): Longest Streak Without Duplicate Letters (`"abca"`) — Hungry Caterpillar
-**Question:** Find the length of the longest substring with all unique letters in `"abca"`.
+## 4. Let's Trace Two More Classics Together (Interactive!)
+
+### Problem 1 (Medium Classic): Longest Substring Without Repeating Characters (`3`)
+**Question:** Find the longest stretch of unique letters in `"abca"`.
 
 <details>
-  <summary><b>👆 Click here to watch the caterpillar crawl across "abca"</b></summary>
+  <summary><b>👆 Click here to watch the Hungry Caterpillar crawl across "abca"</b></summary>
   <br/>
   <table>
     <thead>
       <tr>
         <th>Step</th>
-        <th>Caterpillar</th>
-        <th>Tummy Contents</th>
-        <th>Tummy Happy?</th>
+        <th>Head Eats (<code>right</code>)</th>
+        <th>Tummy Ache? (Duplicate?)</th>
+        <th>Caterpillar Window</th>
         <th>Best Length</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td><b>1</b></td>
-        <td><code><b>[ a ]</b> b c a</code></td>
-        <td><code>{a}</code></td>
-        <td>✅ Happy</td>
+        <td><code>'a'</code></td>
+        <td>No</td>
+        <td><code>[ a ]</code></td>
         <td><code>1</code></td>
       </tr>
       <tr>
         <td><b>2</b></td>
-        <td><code><b>[ a b ]</b> c a</code></td>
-        <td><code>{a, b}</code></td>
-        <td>✅ Happy</td>
+        <td><code>'b'</code></td>
+        <td>No</td>
+        <td><code>[ a, b ]</code></td>
         <td><code>2</code></td>
       </tr>
       <tr>
         <td><b>3</b></td>
-        <td><code><b>[ a b c ]</b> a</code></td>
-        <td><code>{a, b, c}</code></td>
-        <td>✅ Happy</td>
+        <td><code>'c'</code></td>
+        <td>No</td>
+        <td><code>[ a, b, c ]</code></td>
         <td><b><code>3</code> 🏆</b></td>
       </tr>
       <tr>
-        <td><b>4a</b></td>
-        <td><code><b>[ a b c a ]</b></code></td>
-        <td>Two <code>'a'</code>s!</td>
-        <td>🤢 <b>Tummy ache!</b> Pull tail forward!</td>
-        <td>—</td>
-      </tr>
-      <tr>
-        <td><b>4b</b></td>
-        <td><code>a <b>[ b c a ]</b></code></td>
-        <td><code>{b, c, a}</code></td>
-        <td>✅ Fixed!</td>
+        <td><b>4</b></td>
+        <td><code>'a'</code></td>
+        <td>🤕 <b>YES!</b> Duplicate <code>'a'</code>! Spit out left <code>'a'</code> (<code>left = 1</code>)</td>
+        <td><code>[ b, c, a ]</code></td>
         <td><b><code>3</code> 🏆</b></td>
       </tr>
     </tbody>
@@ -171,88 +192,45 @@ flowchart TD
 
 ---
 
-### Problem 3 (Medium): Smallest Group With Sum ≥ 7 (Squeezing Caterpillar!)
-**Question:** Given `[2, 3, 1, 2, 4, 3]` and goal **`7`**, find the **SHORTEST** neighboring group whose sum is at least `7`.
+### Problem 2 (Medium): Minimum Size Subarray Sum (`209`)
+**Question:** Find the **SHORTEST** subarray of positive numbers `[2, 3, 1, 2, 4, 3]` whose sum is at least `7`.
 
-**The Flip in Thinking:**
-* Before (Longest), we shrank when the tummy was **BROKEN** (to fix it).
-* Now (Shortest), we stretch until the caterpillar is **FULL (`sum >= 7`)**, and then **keep pulling the tail in WHILE it is still full** to see how tiny we can make it!
-
-<table>
-  <thead>
-    <tr>
-      <th>What Are You Looking For?</th>
-      <th>When Do You Pull the Tail (<code>left += 1</code>)?</th>
-      <th>When Do You Measure?</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>LONGEST</b> valid window</td>
-      <td>Pull tail while window is <b>BROKEN</b> (fix tummy ache)</td>
-      <td><b>AFTER</b> the <code>while</code> loop (tummy is safe!)</td>
-    </tr>
-    <tr>
-      <td><b>SHORTEST</b> valid window</td>
-      <td>Pull tail while window is <b>VALID</b> (squeeze as small as possible!)</td>
-      <td><b>INSIDE</b> the <code>while</code> loop (before squeezing breaks it!)</td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## 4. WAIT! When Do You NOT Use Sliding Window? (Constraint Lock-In)
-
-There are **TWO huge traps** where Sliding Window breaks! Check these constraints before writing code:
-
-1. **Trap 1 — Items MUST Be Side-by-Side (Contiguous):**
-   Sliding Window only works on **subarrays** or **substrings** (neighbors sitting next to each other). If you are allowed to skip around and cherry-pick items from anywhere in the list (*subsequence*), a window cannot cover them!
-2. **Trap 2 — Negative Numbers Break the Caterpillar!**
-   Imagine a jar containing **`-5` jellybeans** (a candy thief!).
-   Suppose your caterpillar has sum `10` (too big!) and pulls its tail forward to spit out `-5`.
-   What is `10 - (-5)`? **`15`!** Shrinking the caterpillar actually made its sum **BIGGER** instead of smaller! Everything becomes unpredictable!
-
-```mermaid
-flowchart TD
-    Q1{"Are the items SIDE-BY-SIDE<br/>(subarray / substring)?"}
-    Q1 -->|"NO (can pick from anywhere)"| NoSW1["❌ NOT Sliding Window!<br/>(Try HashMap, Two Pointers, or DP)"]
-    Q1 -->|"YES!"| Q2{"Is window size FIXED (size k),<br/>or are all numbers POSITIVE?"}
-    Q2 -->|"YES (Fixed size k OR all positive)"| YesSW["✅ USE SLIDING WINDOW!"]
-    Q2 -->|"NO (Variable size + NEGATIVE numbers!)"| NoSW2["❌ Caterpillar breaks on negatives!<br/>Use Prefix Sum + HashMap instead!"]
-```
+**Caterpillar Flip!** For *longest*, we shrink when **broken**. For *shortest*, we shrink as much as possible while **VALID (`window_sum >= 7`)**, recording the length *inside* the shrink loop!
 
 <details>
-  <summary><b>🧠 Mini Quiz: Sliding Window or Not? (Click to check!)</b></summary>
+  <summary><b>👆 Click here to watch the Shortest-Window Caterpillar</b></summary>
   <br/>
   <table>
     <thead>
       <tr>
-        <th>Problem Clue</th>
-        <th>Use Sliding Window?</th>
-        <th>Why?</th>
+        <th>Head Eats</th>
+        <th>Window Before Shrink</th>
+        <th>Sum &gt;= 7?</th>
+        <th>Shrink Tail While Valid!</th>
+        <th>Shortest Found</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>"Max average of any <b>contiguous subarray of size k</b>" (even with negatives)</td>
-        <td>✅ <b>YES (Fixed Frame)</b></td>
-        <td>Fixed size <code>k</code> always slides 1 step at a time, so negatives are totally fine!</td>
+        <td><code>2, 3, 1, 2</code></td>
+        <td><code>[2, 3, 1, 2]</code> (sum 8)</td>
+        <td>✅ YES!</td>
+        <td>Record len <code>4</code> → drop <code>2</code> → <code>[3, 1, 2]</code> (sum 6, stop)</td>
+        <td><code>4</code></td>
       </tr>
       <tr>
-        <td>"<b>Shortest</b> subarray of <b>positive</b> numbers with sum ≥ 7"</td>
-        <td>✅ <b>YES (Caterpillar)</b></td>
-        <td>Contiguous + all positive numbers = shrinking always lowers the sum!</td>
+        <td><code>4</code></td>
+        <td><code>[3, 1, 2, 4]</code> (sum 10)</td>
+        <td>✅ YES!</td>
+        <td>Len <code>4</code> → drop <code>3</code> (sum 7, len <code>3</code>) → drop <code>1</code> (sum 6, stop)</td>
+        <td><code>3</code></td>
       </tr>
       <tr>
-        <td>"Count subarrays with sum == 7" (array contains <b>negative numbers</b>)</td>
-        <td>❌ <b>NO</b></td>
-        <td>Negative numbers break variable-size shrinking! Use <b>Prefix Sum + HashMap</b>.</td>
-      </tr>
-      <tr>
-        <td>"Longest substring with at most 2 different fruits"</td>
-        <td>✅ <b>YES (Caterpillar)</b></td>
-        <td>Contiguous + shrinking always removes fruits (never adds fruits!).</td>
+        <td><code>3</code></td>
+        <td><code>[2, 4, 3]</code> (sum 9)</td>
+        <td>✅ YES!</td>
+        <td>Len <code>3</code> → drop <code>2</code> → <b><code>[4, 3]</code> (sum 7, len <code>2</code>!)</b> → drop <code>4</code></td>
+        <td><b><code>2</code> 🏆</b></td>
       </tr>
     </tbody>
   </table>
@@ -260,92 +238,102 @@ flowchart TD
 
 ---
 
-## 5. Simple Python Code (Just Like the Stories)
+## 5. WAIT! When Does Sliding Window FAIL? (The Negative Number Trap!)
 
-### Pattern A: Cardboard Cutout (Fixed Size `k`)
+**READ THIS TWICE!** The Hungry Caterpillar ONLY works if:
+* Stretching right makes the window **BIGGER/WORSE**, and
+* Shrinking left makes the window **SMALLER/BETTER**!
+
+Now imagine the array has **NEGATIVE numbers**: `[ 2, -5, 10 ]` and you want sum `>= 7`.
+When the caterpillar shrinks its tail and drops **`-5`**, the sum actually goes **UP** instead of down! The caterpillar has NO idea whether to grow or shrink!
+
+```mermaid
+flowchart TD
+    Q1{"Are you looking for a CONTIGUOUS<br/>subarray or substring?"}
+    Q1 -->|"NO"| NoSW1["❌ Not Sliding Window!<br/>(Try HashMap, Sorting, or DP)"]
+    Q1 -->|"YES"| Q2{"Are you summing numbers that include<br/>NEGATIVE numbers?"}
+    Q2 -->|"YES (Negatives present!)"| NoSW2["🛑 SLIDING WINDOW BREAKS!<br/>Use <b>Prefix Sum + HashMap</b> instead!"]
+    Q2 -->|"NO (All positives / char counts / fixed size k)"| YesSW["✅ USE SLIDING WINDOW!<br/>Cardboard Frame (fixed) or Caterpillar (variable)!"]
+```
+
+---
+
+## 6. Simple Python Code (Just Like the Stories)
+
+### Pattern A: Cardboard Candy Frame (Fixed Window of Size `k`)
 ```python
-def max_jellybeans(jars: list[int], k: int) -> int:
-    window_sum = sum(jars[:k])      # Count the very first k jars
+def max_sum_size_k(nums: list[int], k: int) -> int:
+    window_sum = sum(nums[:k])     # Fill first frame
     best = window_sum
 
-    for right in range(k, len(jars)):
-        window_sum += jars[right]       # Add new jar sliding in on the right
-        window_sum -= jars[right - k]   # Subtract old jar dropping out on the left
+    for right in range(k, len(nums)):
+        window_sum += nums[right]      # +1 candy entering right
+        window_sum -= nums[right - k]  # -1 candy leaving left
         best = max(best, window_sum)
 
     return best
 ```
 
-### Pattern B: Hungry Caterpillar — LONGEST Window
+### Pattern B: Hungry Caterpillar (`3. Longest Substring Without Repeating Characters`)
 ```python
-def longest_unique_streak(s: str) -> int:
+def length_of_longest_substring(s: str) -> int:
+    in_tummy = set()
     left = 0
-    tummy = set()
     best = 0
 
     for right in range(len(s)):
-        # If eating s[right] causes a tummy ache, pull tail forward!
-        while s[right] in tummy:
-            tummy.remove(s[left])
+        while s[right] in in_tummy:     # Tummy ache! Duplicate!
+            in_tummy.remove(s[left])    # Spit out tail letter
             left += 1
-
-        tummy.add(s[right])                  # Safely eat new letter
-        best = max(best, right - left + 1)   # Measure caterpillar length
+        in_tummy.add(s[right])          # Eat new letter
+        best = max(best, right - left + 1)
 
     return best
 ```
 
-### Pattern C: Squeezing Caterpillar — SHORTEST Window
+### Pattern C: Time-Traveler's Lemonade Stand (`121. Best Time to Buy and Sell Stock`)
 ```python
-def shortest_subarray_at_least(target: int, nums: list[int]) -> int:
-    left = 0
-    window_sum = 0
-    best = float("inf")
+def max_profit(prices: list[int]) -> int:
+    buy = 0
+    best_profit = 0
 
-    for right in range(len(nums)):
-        window_sum += nums[right]            # Head eats next number
+    for sell in range(1, len(prices)):
+        if prices[sell] < prices[buy]:
+            buy = sell                  # Found a cheaper day -> teleport buy here!
+        else:
+            best_profit = max(best_profit, prices[sell] - prices[buy])
 
-        # Caterpillar is FULL! Squeeze tail to see how tiny it can get!
-        while window_sum >= target:
-            best = min(best, right - left + 1)
-            window_sum -= nums[left]
-            left += 1
-
-    return 0 if best == float("inf") else best
+    return best_profit
 ```
 
-> 💡 **Quick Formula to Remember:** The number of items inside your window from `left` to `right` is always **`right - left + 1`**. (Example: from spot `2` to spot `4` is `4 - 2 + 1 = 3` items: spots 2, 3, and 4).
+---
+
+## 7. Your Practice Ladder (Easy → Hard)
+
+### Stage 1: Fixed-Size Cardboard Frame (Easy → Medium)
+1. [643. Maximum Average Subarray I](./problems/643-maximum-average-subarray-i.md) — *Purest cardboard frame*
+2. [1876. Substrings of Size Three with Distinct Characters](./problems/1876-substrings-of-size-three-with-distinct-characters.md) — *Tiny frame of size 3*
+3. [1343. Number of Sub-arrays of Size K and Avg >= Threshold](./problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.md) — *Count valid frames*
+4. [1456. Maximum Number of Vowels in Substring of Length K](./problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length.md) — *+1 vowel in, -1 vowel out*
+5. [2461. Maximum Sum of Distinct Subarrays With Length K](./problems/2461-maximum-sum-of-distinct-subarrays-with-length-k.md) — *Frame + HashMap scales*
+6. [567. Permutation in String](./problems/567-permutation-in-string.md) — *Does frame's letter count match `s1`?*
+7. [438. Find All Anagrams in a String](./problems/438-find-all-anagrams-in-a-string.md) — *Collect every matching frame start*
+
+### Stage 2: Variable-Size Caterpillar & Stock (Easy → Medium)
+8. [121. Best Time to Buy and Sell Stock](./problems/121-best-time-to-buy-and-sell-stock.md) — *Time-Traveler's Lemonade Stand!*
+9. [3. Longest Substring Without Repeating Characters](./problems/3-longest-substring-without-repeating-characters.md) — *Classic Hungry Caterpillar*
+10. [904. Fruit Into Baskets](./problems/904-fruit-into-baskets.md) — *At most 2 fruit types in tummy*
+11. [1004. Max Consecutive Ones III](./problems/1004-max-consecutive-ones-iii.md) — *Allowed up to `k` zeroes in tummy*
+12. [1493. Longest Subarray of 1's After Deleting One Element](./problems/1493-longest-subarray-of-1s-after-deleting-one-element.md) — *Same as `1004` with `k = 1`!*
+13. [209. Minimum Size Subarray Sum](./problems/209-minimum-size-subarray-sum.md) — *Shortest valid caterpillar*
+14. [713. Subarray Product Less Than K](./problems/713-subarray-product-less-than-k.md) — *Every valid window adds `right - left + 1` subarrays*
+
+### Stage 3: Hard Boss
+15. [76. Minimum Window Substring](./problems/76-minimum-window-substring.md) — *Shrink while holding all required letters!*
 
 ---
 
-## 6. Your Practice Ladder (Easy → Hard)
-
-### Stage 1: Cardboard Cutout (Fixed Size `k`)
-1. [643. Maximum Average Subarray I](./problems/643-maximum-average-subarray-i.md) — *Exact jellybean jar warm-up*
-2. [1343. Sub-arrays of Size K with Avg >= Threshold](./problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.md) — *Count good windows*
-3. [1456. Max Vowels in Substring of Length K](./problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length.md) — *Cardboard window on letters*
-4. [1876. Substrings of Size 3 with Distinct Chars](./problems/1876-substrings-of-size-three-with-distinct-characters.md) — *Fixed window of width 3*
-5. [2461. Max Sum of Distinct Subarrays With Length K](./problems/2461-maximum-sum-of-distinct-subarrays-with-length-k.md) — *Fixed window + duplicate check*
-6. [567. Permutation in String](./problems/567-permutation-in-string.md) — *Fixed window matching letter scales*
-7. [438. Find All Anagrams in a String](./problems/438-find-all-anagrams-in-a-string.md) — *Save every matching window start*
-
-### Stage 2: Hungry Caterpillar — Longest & Counting
-8. [121. Best Time to Buy and Sell Stock](./problems/121-best-time-to-buy-and-sell-stock.md) — *Keep lowest buy price at tail, test selling at head*
-9. [3. Longest Substring Without Repeating Characters](./problems/3-longest-substring-without-repeating-characters.md) — *The classic duplicate-tummy caterpillar*
-10. [904. Fruit Into Baskets](./problems/904-fruit-into-baskets.md) — *At most 2 fruit flavors in tummy*
-11. [1004. Max Consecutive Ones III](./problems/1004-max-consecutive-ones-iii.md) — *At most `k` zeroes allowed inside*
-12. [1493. Longest Subarray of 1s After Deleting One](./problems/1493-longest-subarray-of-1s-after-deleting-one-element.md) — *At most 1 zero inside, then drop it*
-13. [713. Subarray Product Less Than K](./problems/713-subarray-product-less-than-k.md) — *Count `right - left + 1` new valid subarrays each step*
-
-### Stage 3: Squeezing Caterpillar — Shortest (Medium → Hard Boss)
-14. [209. Minimum Size Subarray Sum](./problems/209-minimum-size-subarray-sum.md) — *Squeeze while valid*
-15. [76. Minimum Window Substring](./problems/76-minimum-window-substring.md) — *Hard Boss: squeeze while all required letters are inside*
-
----
-
-## 7. Time & Space Explained Simply
-
-Let's connect the official Big-O names straight back to our **Cardboard Cutout** and **Caterpillar** stories:
+## 8. Time & Space Explained Simply
 
 <table>
   <thead>
@@ -357,18 +345,18 @@ Let's connect the official Big-O names straight back to our **Cardboard Cutout**
   </thead>
   <tbody>
     <tr>
-      <td><b>Head & Tail moving forward</b></td>
-      <td>Even though there is a <code>while</code> inside a <code>for</code>, the caterpillar's head eats each candy <b>once</b>, and its tail passes each candy <b>at most once</b> (never walks backward!). <code>N + N = 2N</code> steps!</td>
+      <td><b>Why is a <code>while</code> inside a <code>for</code> NOT slow?!</b></td>
+      <td>The caterpillar's head (<code>right</code>) touches each item ONCE, and its tail (<code>left</code>) also passes each item AT MOST ONCE! Total steps = at most <code>2N</code>!</td>
       <td><b><code>O(N)</code> Time</b></td>
     </tr>
     <tr>
-      <td><b>Cardboard window tracking just a sum</b></td>
-      <td>You only keep <b>1 single number</b> in your head (<code>window_sum</code>)!</td>
+      <td><b>Cardboard frame / Stock</b></td>
+      <td>You only remember a couple of numbers (<code>window_sum</code>, <code>buy</code>).</td>
       <td><b><code>O(1)</code> Space</b></td>
     </tr>
     <tr>
-      <td><b>Caterpillar tracking unique flavors</b></td>
-      <td>You keep a small crate/set for the <code>K</code> unique items currently inside the caterpillar's tummy.</td>
+      <td><b>Caterpillar with letter counts</b></td>
+      <td>You store up to <code>K</code> unique letters inside your HashMap/Set (at most 26 for lowercase English letters!).</td>
       <td><b><code>O(K)</code> Space</b></td>
     </tr>
   </tbody>
