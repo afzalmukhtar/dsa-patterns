@@ -1,4 +1,4 @@
-# 08. DFS (Depth-First Search) & Backtracking
+# 13. DFS (Depth-First Search) & Backtracking
 
 > **Think of it like this:** BFS sends out wide ripples; **DFS is a fearless cave explorer** who picks ONE tunnel, marches ALL the way to the very dead end, writes down what they discovered, and **walks backward to try the next tunnel**!
 

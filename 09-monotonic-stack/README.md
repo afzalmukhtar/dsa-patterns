@@ -1,4 +1,4 @@
-# 06. Monotonic Stack (and Monotonic Deque)
+# 09. Monotonic Stack (and Monotonic Deque)
 
 > **Think of it like this:** Put waiting items on a **single-line bench** where everyone stays neatly ordered from **tallest to shortest** (or shortest to tallest). The second a taller newcomer walks in, everyone shorter on the bench immediately gets their answer and leaves!
 

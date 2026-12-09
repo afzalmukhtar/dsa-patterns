@@ -1,4 +1,4 @@
-# 03. Binary Search
+# 06. Binary Search
 
 > **Think of it like this:** Never flip through a dictionary one page at a time—**rip it open straight to the middle**, check if your word is earlier or later, and **throw away the ENTIRE wrong half** in one move!
 

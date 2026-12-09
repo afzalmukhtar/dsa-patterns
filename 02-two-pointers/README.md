@@ -1,4 +1,4 @@
-# 01. Two Pointers
+# 02. Two Pointers
 
 > **Think of it like this:** Instead of using extra crates or checking every possible pair, just put **two (or three!) hands** on the line of items and move them smartly so you solve it in **one smooth pass** using **zero extra space**.
 

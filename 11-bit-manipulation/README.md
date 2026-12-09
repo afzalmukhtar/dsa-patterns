@@ -1,4 +1,4 @@
-# 15. Bit Manipulation
+# 11. Bit Manipulation
 
 > **Think of it like this:** Inside a computer, every number is just a **row of ON/OFF light switches** (`1` = ON, `0` = OFF). Instead of doing slow loops or buying HashMap crates, you can flip switches directly at lightning speed using **zero extra space**!
 
@@ -194,7 +194,7 @@ def count_bits(n: int) -> list[int]:
 
 ## 7. Your Practice Ladder (Easy → Hard)
 
-1. [136. Single Number](../05-hashmap-frequency-map/problems/136-single-number.md) — *Pure XOR Twin Eraser*
+1. [136. Single Number](../01-hashmap-frequency-map/problems/136-single-number.md) — *Pure XOR Twin Eraser*
 2. **231. Power of Two** (Easy) — *One-line Brian Kernighan check!*
 3. **191. Number of 1 Bits** (Easy) — *Count Brian Kernighan zaps*
 4. **268. Missing Number** (Easy) — *XOR array values with `0..n`*

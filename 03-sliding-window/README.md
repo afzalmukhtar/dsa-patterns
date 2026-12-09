@@ -1,4 +1,4 @@
-# 02. Sliding Window
+# 03. Sliding Window
 
 > **Think of it like this:** Never recount the whole group from scratch! Slide a **cardboard cutout window** 1 step to the right—just **ADD the 1 new item entering on the right** and **SUBTRACT the 1 old item leaving on the left**!
 

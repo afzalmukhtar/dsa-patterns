@@ -1,4 +1,4 @@
-# 10. Greedy
+# 08. Greedy
 
 > **Think of it like this:** Don't stress about every possible future path—at every single step, just make the **smartest, best-looking choice RIGHT NOW** and never look back!
 
@@ -67,7 +67,7 @@ Total profit = `$4 + $3 = $7`!
 
 ## 4. FAMOUS NAMED ALGORITHM: Kadane's Algorithm (`53. Maximum Subarray`)
 
-> **Why is Kadane's so famous?** Computer scientist **Jay Kadane** invented a 5-line **Greedy + Dynamic Programming** masterpiece that finds the **largest sum of any side-by-side stretch** (even with negative numbers!) in **ONE single walk**! *(It lives in `09-dynamic-programming/problems/53-maximum-subarray.md`, and its heart is PURE Greedy intuition!)*
+> **Why is Kadane's so famous?** Computer scientist **Jay Kadane** invented a 5-line **Greedy + Dynamic Programming** masterpiece that finds the **largest sum of any side-by-side stretch** (even with negative numbers!) in **ONE single walk**! *(It lives in `16-dynamic-programming/problems/53-maximum-subarray.md`, and its heart is PURE Greedy intuition!)*
 
 ### The Analogy: The Backpacker & Bad Baggage!
 Imagine you are walking along a trail picking up money bags (positive) and paying tolls (negative):
@@ -230,7 +230,7 @@ def can_jump(nums: list[int]) -> bool:
 1. **455. Assign Cookies** (Easy) — *Sort both; smallest working cookie to easiest kid*
 2. **860. Lemonade Change** (Easy) — *Always hand out `$10` before `$5` bills*
 3. **122. Best Time to Buy and Sell Stock II** (Medium) — *Pocket every single uphill jump!*
-4. **53. Maximum Subarray** (Medium — in `09-dynamic-programming/problems/`) — **Kadane's Algorithm!**
+4. **53. Maximum Subarray** (Medium — in `16-dynamic-programming/problems/`) — **Kadane's Algorithm!**
 5. **55. Jump Game** (Medium) — *Kangaroo stepping stones (`farthest` reach)*
 6. **45. Jump Game II** (Medium) — *Minimum jumps by jumping only when current reach ends*
 7. **134. Gas Station** (Medium) — *Reset start whenever tank drops below 0*

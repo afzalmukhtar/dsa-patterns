@@ -1,4 +1,4 @@
-# 11. Intervals
+# 07. Intervals
 
 > **Think of it like this:** Intervals are just **time blocks on a daily calendar**. They look chaotic when jumbled up—so **ALWAYS sort them first**, then simply check if two neighboring blocks **bump into each other**!
 

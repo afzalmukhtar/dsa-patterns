@@ -1,4 +1,4 @@
-# 07. BFS (Breadth-First Search) & Level-Order
+# 12. BFS (Breadth-First Search) & Level-Order
 
 > **Think of it like this:** Drop a **pebble into a calm pond** — the ripples spread outward in **perfect rings (Ring 1, then Ring 2, then Ring 3...)**. Because BFS checks EVERY close spot before touching anything farther away, the **very first time** it touches your target, you are **100% GUARANTEED** it's the **SHORTEST path**!
 
@@ -102,7 +102,7 @@ Because every step costs **1 move**, BFS ripples out 1 mutation at a time — th
 ## 4. WAIT! When Does BFS FAIL? (Constraint Lock-In)
 
 1. **Top #1 Beginner Bug (Memory Explosion!):** Always mark a spot as **`visited` THE INSTANT YOU PUSH IT INTO THE QUEUE** — NOT when you pop it! Otherwise 4 neighbors will push the same tile into the queue 4 times!
-2. **Weighted Roads (Different Costs!):** BFS assumes every step costs the **EXACT SAME (`1`)**. If Road A costs `$1` and Road B costs `$50`, BFS breaks — use **Dijkstra's Algorithm** (`13-graph-patterns`) instead!
+2. **Weighted Roads (Different Costs!):** BFS assumes every step costs the **EXACT SAME (`1`)**. If Road A costs `$1` and Road B costs `$50`, BFS breaks — use **Dijkstra's Algorithm** (`15-graph-patterns`) instead!
 
 ```mermaid
 flowchart TD

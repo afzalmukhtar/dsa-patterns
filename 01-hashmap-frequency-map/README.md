@@ -1,4 +1,4 @@
-# 05. HashMap & Frequency Map
+# 01. HashMap & Frequency Map
 
 > **Think of it like this:** Instead of digging through one giant messy box over and over, sort your stuff into **labeled crates** so you can grab what you need on the **very first try**.
 

@@ -8,22 +8,22 @@
 
 | Block | # | Pattern | 1-Line Analogy Anchor | Named Algorithms & Iconic Families | Repo Files | Folder Guide |
 | :---: | :-: | :--- | :--- | :--- | :-: | :-: |
-| **1. Core** | **01** | [**HashMap / Frequency Map**](#01-hashmap--frequency-map) | Labeled fruit crates & weighing scales | **Boyer-Moore Voting**, `1. Two Sum` | **8** | [📂 Guide](./05-hashmap-frequency-map/README.md) |
-| **1. Core** | **02** | [**Prefix Sum**](#02-prefix-sum) | Piggy bank notebook & two flashlights | Prefix + HashMap (`560`), Two Flashlights (`238`) | **1** | [📂 Guide](./04-prefix-sum/README.md) |
-| **1. Core** | **03** | [**Two Pointers**](#03-two-pointers) | Two hands on a sorted toy shelf | **Dutch National Flag**, `2Sum→3Sum→4Sum`, Water Twins | **16** | [📂 Guide](./01-two-pointers/README.md) |
-| **1. Core** | **04** | [**Sliding Window**](#04-sliding-window) | Cardboard candy frame & hungry caterpillar | **Stock I** (`121`), Fixed & Variable Windows | **15** | [📂 Guide](./02-sliding-window/README.md) |
-| **2. Smart** | **05** | [**Fast & Slow Pointers**](#05-fast--slow-pointers) | Tortoise (1x) & Hare (2x) race track | **Floyd's Cycle-Finding Algorithm** | **4** | [📂 Guide](./03-fast-slow-pointers/README.md) |
-| **2. Smart** | **06** | [**Binary Search**](#06-binary-search) | Rip dictionary in half / Lightbulb switch | Exact, Left/Right Boundary, Answer Space | **5** | [📂 Guide](./03-binary-search/README.md) |
-| **2. Smart** | **07** | [**Intervals**](#07-intervals) | Sticky notes on a timeline & door clicker | **Activity Selection**, **Sweep Line** | *Core* | [📂 Guide](./11-intervals/README.md) |
-| **2. Smart** | **08** | [**Greedy**](#08-greedy) | Cashier coins, kangaroo, & Alien Coins trap | **Kadane's Algorithm**, **Stock II** (`122`) | *Core* | [📂 Guide](./10-greedy/README.md) |
-| **3. Structs** | **09** | [**Monotonic Stack & Deque**](#09-monotonic-stack--deque) | Waiting bench & VIP clubhouse two doors | **Monotonic Deque** (`239`), Histogram (`84`) | **6** | [📂 Guide](./06-monotonic-stack/README.md) |
-| **3. Structs** | **10** | [**Heap / Priority Queue**](#10-heap--priority-queue) | ER triage board, VIP table, & seesaw | **Floyd's `heapify`**, Two-Heaps Median, K-Way Merge | *Core* | [📂 Guide](./12-heap-priority-queue/README.md) |
-| **3. Structs** | **11** | [**Trie (Prefix Tree)**](#11-trie-prefix-tree) | Shared letter hallways + ⭐ Gold Star | Wildcard DFS (`211`), Boggle Pruning (`212`) | *Core* | [📂 Guide](./14-trie/README.md) |
-| **3. Structs** | **12** | [**Bit Manipulation**](#12-bit-manipulation) | ON/OFF light switches & XOR twin eraser | **Brian Kernighan's** `n & (n - 1)`, XOR Twins | *Core* | [📂 Guide](./15-bit-manipulation/README.md) |
-| **4. Bosses** | **13** | [**BFS / Level-Order**](#13-bfs--level-order) | Pond ripples (Drop all pebbles at $t=0$!) | **Multi-Source BFS**, Word Ladder (`127`) | **9** | [📂 Guide](./07-bfs-level-order/README.md) |
-| **4. Bosses** | **14** | [**DFS & Backtracking**](#14-dfs--backtracking) | Lazy manager & dressing-room undo button | Top-Down/Bottom-Up Tree, Choose–Explore–Undo | **4** | [📂 Guide](./08-dfs-backtracking/README.md) |
-| **4. Bosses** | **15** | [**Graph Patterns**](#15-graph-patterns) | Sinking islands, recipes, captains, & GPS | **Kahn's**, **Union-Find (DSU)**, **Dijkstra's**, Bellman-Ford, MST | *Core* | [📂 Guide](./13-graph-patterns/README.md) |
-| **4. Bosses** | **16** | [**Dynamic Programming**](#16-dynamic-programming) | Lazy genius's sticky-note wall | **Kadane's**, 0/1 & Unbounded Knapsack, 2D Grids, LCS | **1** | [📂 Guide](./09-dynamic-programming/README.md) |
+| **1. Core** | **01** | [**HashMap / Frequency Map**](#01-hashmap--frequency-map) | Labeled fruit crates & weighing scales | **Boyer-Moore Voting**, `1. Two Sum` | **8** | [📂 Guide](./01-hashmap-frequency-map/README.md) |
+| **1. Core** | **02** | [**Two Pointers**](#02-two-pointers) | Two hands on a sorted toy shelf | **Dutch National Flag**, `2Sum→3Sum→4Sum`, Water Twins | **16** | [📂 Guide](./02-two-pointers/README.md) |
+| **1. Core** | **03** | [**Sliding Window**](#03-sliding-window) | Cardboard candy frame & hungry caterpillar | **Stock I** (`121`), Fixed & Variable Windows | **15** | [📂 Guide](./03-sliding-window/README.md) |
+| **1. Core** | **04** | [**Fast & Slow Pointers**](#04-fast--slow-pointers) | Tortoise (1x) & Hare (2x) race track | **Floyd's Cycle-Finding Algorithm** | **4** | [📂 Guide](./04-fast-slow-pointers/README.md) |
+| **1. Core** | **05** | [**Prefix Sum**](#05-prefix-sum) | Piggy bank notebook & two flashlights | Prefix + HashMap (`560`), Two Flashlights (`238`) | **1** | [📂 Guide](./05-prefix-sum/README.md) |
+| **2. Smart** | **06** | [**Binary Search**](#06-binary-search) | Rip dictionary in half / Lightbulb switch | Exact, Left/Right Boundary, Answer Space | **5** | [📂 Guide](./06-binary-search/README.md) |
+| **2. Smart** | **07** | [**Intervals**](#07-intervals) | Sticky notes on a timeline & door clicker | **Activity Selection**, **Sweep Line** | *Core* | [📂 Guide](./07-intervals/README.md) |
+| **2. Smart** | **08** | [**Greedy**](#08-greedy) | Cashier coins, kangaroo, & Alien Coins trap | **Kadane's Algorithm**, **Stock II** (`122`) | *Core* | [📂 Guide](./08-greedy/README.md) |
+| **3. Structs** | **09** | [**Monotonic Stack & Deque**](#09-monotonic-stack--deque) | Waiting bench & VIP clubhouse two doors | **Monotonic Deque** (`239`), Histogram (`84`) | **6** | [📂 Guide](./09-monotonic-stack/README.md) |
+| **3. Structs** | **10** | [**Heap / Priority Queue**](#10-heap--priority-queue) | ER triage board, VIP table, & seesaw | **Floyd's `heapify`**, Two-Heaps Median, K-Way Merge | *Core* | [📂 Guide](./10-heap-priority-queue/README.md) |
+| **3. Structs** | **11** | [**Bit Manipulation**](#11-bit-manipulation) | ON/OFF light switches & XOR twin eraser | **Brian Kernighan's** `n & (n - 1)`, XOR Twins | *Core* | [📂 Guide](./11-bit-manipulation/README.md) |
+| **4. Bosses** | **12** | [**BFS / Level-Order**](#12-bfs--level-order) | Pond ripples (Drop all pebbles at $t=0$!) | **Multi-Source BFS**, Word Ladder (`127`) | **9** | [📂 Guide](./12-bfs-level-order/README.md) |
+| **4. Bosses** | **13** | [**DFS & Backtracking**](#13-dfs--backtracking) | Lazy manager & dressing-room undo button | Top-Down/Bottom-Up Tree, Choose–Explore–Undo | **4** | [📂 Guide](./13-dfs-backtracking/README.md) |
+| **4. Bosses** | **14** | [**Trie (Prefix Tree)**](#14-trie-prefix-tree) | Shared letter hallways + ⭐ Gold Star | Wildcard DFS (`211`), Boggle Pruning (`212`) | *Core* | [📂 Guide](./14-trie/README.md) |
+| **4. Bosses** | **15** | [**Graph Patterns**](#15-graph-patterns) | Sinking islands, recipes, captains, & GPS | **Kahn's**, **Union-Find (DSU)**, **Dijkstra's**, Bellman-Ford, MST | *Core* | [📂 Guide](./15-graph-patterns/README.md) |
+| **4. Bosses** | **16** | [**Dynamic Programming**](#16-dynamic-programming) | Lazy genius's sticky-note wall | **Kadane's**, 0/1 & Unbounded Knapsack, 2D Grids, LCS | **1** | [📂 Guide](./16-dynamic-programming/README.md) |
 
 **Total Implemented Solutions Indexed:** **69 Problems** (Markdown + Python) | **Practice Checklists:** [🎯 Blind 75](./practice/blind75.md) | [🎯 NeetCode 150](./practice/neetcode150.md)
 
@@ -126,7 +126,7 @@ flowchart TD
 
 ### 01. HashMap / Frequency Map
 
-> **Folder:** [📂 `05-hashmap-frequency-map`](./05-hashmap-frequency-map/README.md) | **Implemented:** 8 Problems
+> **Folder:** [📂 `01-hashmap-frequency-map`](./01-hashmap-frequency-map/README.md) | **Implemented:** 8 Problems
 > **Analogy Anchor:** Labeled fruit crates & weighing scales — empty the crate **once** ($O(N)$), grab any label **instantly** ($O(1)$).
 > **When NOT to Use:** If the input is **already sorted** (conveyor belt!), you can usually solve it in $O(1)$ space with **Two Pointers** or a single running counter.
 
@@ -219,98 +219,20 @@ def majority_element(nums: list[int]) -> int:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 1 | [`📄 LC 1: Two Sum`](./05-hashmap-frequency-map/problems/1-two-sum.md) | [`💻 1-two-sum.py`](./05-hashmap-frequency-map/problems/1-two-sum.py) | Missing Piece | Check `target - x in seen` before inserting `x` | $O(n)$ / $O(n)$ |
-| 49 | [`📄 LC 49: Group Anagrams`](./05-hashmap-frequency-map/problems/49-group-anagrams.md) | [`💻 49-group-anagrams.py`](./05-hashmap-frequency-map/problems/49-group-anagrams.py) | Canonical Key | Key = `tuple(sorted(word))` or 26-letter count tuple | $O(nk \log k)$ / $O(nk)$ |
-| 128 | [`📄 LC 128: Longest Consecutive Sequence`](./05-hashmap-frequency-map/problems/128-longest-consecutive-sequence.md) | [`💻 128-longest-consecutive-sequence.py`](./05-hashmap-frequency-map/problems/128-longest-consecutive-sequence.py) | Streak Start | Only grow upward if `x - 1 not in num_set` | $O(n)$ / $O(n)$ |
-| 136 | [`📄 LC 136: Single Number`](./05-hashmap-frequency-map/problems/136-single-number.md) | [`💻 136-single-number.py`](./05-hashmap-frequency-map/problems/136-single-number.py) | XOR / Map | $x \oplus x = 0 \implies$ XOR all for $O(1)$ space | $O(n)$ / $O(1)$ |
-| 217 | [`📄 LC 217: Contains Duplicate`](./05-hashmap-frequency-map/problems/217-contains-duplicate.md) | [`💻 217-contains-duplicate.py`](./05-hashmap-frequency-map/problems/217-contains-duplicate.py) | HashSet | Return `True` on first duplicate hit | $O(n)$ / $O(n)$ |
-| 242 | [`📄 LC 242: Valid Anagram`](./05-hashmap-frequency-map/problems/242-valid-anagram.md) | [`💻 242-valid-anagram.py`](./05-hashmap-frequency-map/problems/242-valid-anagram.py) | Freq Scales | `Counter(s) == Counter(t)` | $O(n)$ / $O(1)$ |
-| 347 | [`📄 LC 347: Top K Frequent Elements`](./05-hashmap-frequency-map/problems/347-top-k-frequent-elements.md) | [`💻 347-top-k-frequent-elements.py`](./05-hashmap-frequency-map/problems/347-top-k-frequent-elements.py) | Bucket Sort | Index buckets by frequency, scan from back | $O(n)$ / $O(n)$ |
-| 560 | [`📄 LC 560: Subarray Sum Equals K`](./05-hashmap-frequency-map/problems/560-subarray-sum-equals-k.md) | [`💻 560-subarray-sum-equals-k.py`](./05-hashmap-frequency-map/problems/560-subarray-sum-equals-k.py) | Prefix + Map | Seed `{0: 1}`; count past `running - k` | $O(n)$ / $O(n)$ |
+| 1 | [`📄 LC 1: Two Sum`](./01-hashmap-frequency-map/problems/1-two-sum.md) | [`💻 1-two-sum.py`](./01-hashmap-frequency-map/problems/1-two-sum.py) | Missing Piece | Check `target - x in seen` before inserting `x` | $O(n)$ / $O(n)$ |
+| 49 | [`📄 LC 49: Group Anagrams`](./01-hashmap-frequency-map/problems/49-group-anagrams.md) | [`💻 49-group-anagrams.py`](./01-hashmap-frequency-map/problems/49-group-anagrams.py) | Canonical Key | Key = `tuple(sorted(word))` or 26-letter count tuple | $O(nk \log k)$ / $O(nk)$ |
+| 128 | [`📄 LC 128: Longest Consecutive Sequence`](./01-hashmap-frequency-map/problems/128-longest-consecutive-sequence.md) | [`💻 128-longest-consecutive-sequence.py`](./01-hashmap-frequency-map/problems/128-longest-consecutive-sequence.py) | Streak Start | Only grow upward if `x - 1 not in num_set` | $O(n)$ / $O(n)$ |
+| 136 | [`📄 LC 136: Single Number`](./01-hashmap-frequency-map/problems/136-single-number.md) | [`💻 136-single-number.py`](./01-hashmap-frequency-map/problems/136-single-number.py) | XOR / Map | $x \oplus x = 0 \implies$ XOR all for $O(1)$ space | $O(n)$ / $O(1)$ |
+| 217 | [`📄 LC 217: Contains Duplicate`](./01-hashmap-frequency-map/problems/217-contains-duplicate.md) | [`💻 217-contains-duplicate.py`](./01-hashmap-frequency-map/problems/217-contains-duplicate.py) | HashSet | Return `True` on first duplicate hit | $O(n)$ / $O(n)$ |
+| 242 | [`📄 LC 242: Valid Anagram`](./01-hashmap-frequency-map/problems/242-valid-anagram.md) | [`💻 242-valid-anagram.py`](./01-hashmap-frequency-map/problems/242-valid-anagram.py) | Freq Scales | `Counter(s) == Counter(t)` | $O(n)$ / $O(1)$ |
+| 347 | [`📄 LC 347: Top K Frequent Elements`](./01-hashmap-frequency-map/problems/347-top-k-frequent-elements.md) | [`💻 347-top-k-frequent-elements.py`](./01-hashmap-frequency-map/problems/347-top-k-frequent-elements.py) | Bucket Sort | Index buckets by frequency, scan from back | $O(n)$ / $O(n)$ |
+| 560 | [`📄 LC 560: Subarray Sum Equals K`](./01-hashmap-frequency-map/problems/560-subarray-sum-equals-k.md) | [`💻 560-subarray-sum-equals-k.py`](./01-hashmap-frequency-map/problems/560-subarray-sum-equals-k.py) | Prefix + Map | Seed `{0: 1}`; count past `running - k` | $O(n)$ / $O(n)$ |
 
 ---
 
-### 02. Prefix Sum
+### 02. Two Pointers
 
-> **Folder:** [📂 `04-prefix-sum`](./04-prefix-sum/README.md) | **Implemented:** 1 Problem *(+ LC 560 in HashMap)*
-> **Analogy Anchor:** Piggy bank nightly total notebook (`prefix[R+1] - prefix[L]`) & Two Flashlights in a dark hallway (`left_beam * right_beam`).
-> **When NOT to Use:** If the array keeps **changing/updating** between queries (rewriting the whole notebook costs $O(N)$ per update — use Segment Tree / Fenwick Tree instead).
-
-#### 📝 Pseudocode & Clean Algorithms to Revise
-
-**Sample 1: Piggy Bank Notebook (Static Range Sum in $O(1)$)**
-```text
-PSEUDOCODE:
-1. Build prefix array of length N + 1 with prefix[0] = 0 (Day 0!).
-2. For each index i: prefix[i + 1] = prefix[i] + nums[i].
-3. Sum of slice [L .. R] = prefix[R + 1] - prefix[L].
-```
-```python
-def build_prefix(nums: list[int]) -> list[int]:
-    prefix = [0] * (len(nums) + 1)
-    for i, x in enumerate(nums):
-        prefix[i + 1] = prefix[i] + x
-    return prefix
-
-def range_sum(prefix: list[int], left: int, right: int) -> int:
-    return prefix[right + 1] - prefix[left]
-```
-
-**Sample 2: Prefix Sum + HashMap (`560. Subarray Sum Equals K` — Works with NEGATIVES!)**
-```text
-PSEUDOCODE:
-1. Seed past_totals = {0: 1}  (CRITICAL: handles subarrays starting at index 0!)
-2. Walk each number x:
-       running_total += x
-       count += past_totals.get(running_total - k, 0)
-       past_totals[running_total] += 1
-```
-```python
-def subarray_sum_equals_k(nums: list[int], k: int) -> int:
-    past_totals = {0: 1}
-    running_total = 0
-    count = 0
-
-    for x in nums:
-        running_total += x
-        count += past_totals.get(running_total - k, 0)
-        past_totals[running_total] = past_totals.get(running_total, 0) + 1
-
-    return count
-```
-
-**Sample 3: Two Flashlights — No Division, $O(1)$ Extra Space (`238. Product of Array Except Self`)**
-```python
-def product_except_self(nums: list[int]) -> list[int]:
-    n = len(nums)
-    result = [1] * n
-
-    # Pass 1: Left flashlight (product of everyone strictly to the left)
-    left_beam = 1
-    for i in range(n):
-        result[i] = left_beam
-        left_beam *= nums[i]
-
-    # Pass 2: Right flashlight (multiply by everyone strictly to the right)
-    right_beam = 1
-    for i in range(n - 1, -1, -1):
-        result[i] *= right_beam
-        right_beam *= nums[i]
-
-    return result
-```
-
-#### 📂 Repo Problem Index (1 Problem)
-
-| # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
-| :-: | :--- | :--- | :--- | :--- | :-: |
-| 238 | [`📄 LC 238: Product of Array Except Self`](./04-prefix-sum/problems/238-product-of-array-except-self.md) | [`💻 238-product-of-array-except-self.py`](./04-prefix-sum/problems/238-product-of-array-except-self.py) | Two Flashlights | Left-to-right prefix into `res`, right-to-left suffix multiply | $O(n)$ / $O(1)$ |
-
----
-
-### 03. Two Pointers
-
-> **Folder:** [📂 `01-two-pointers`](./01-two-pointers/README.md) | **Implemented:** 16 Problems
+> **Folder:** [📂 `02-two-pointers`](./02-two-pointers/README.md) | **Implemented:** 16 Problems
 > **Analogy Anchor:** Two hands squeezing a sorted toy shelf, Scout & Stacker cleaning a Lego shelf in-place, and Dijkstra's 3-zone Dutch Flag rug.
 > **When NOT to Use:** Unsorted array where you must return **original indices** (`1. Two Sum` $\implies$ use HashMap!).
 
@@ -432,28 +354,28 @@ def trap(height: list[int]) -> int:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 11 | [`📄 LC 11: Container With Most Water`](./01-two-pointers/problems/11-container-with-most-water.md) | [`💻 11-container-with-most-water.py`](./01-two-pointers/problems/11-container-with-most-water.py) | Two Walls | Always move the **shorter** wall inward | $O(n)$ / $O(1)$ |
-| 15 | [`📄 LC 15: 3Sum`](./01-two-pointers/problems/15-3sum.md) | [`💻 15-3sum.py`](./01-two-pointers/problems/15-3sum.py) | Pin 1 + 2P | Sort + pin `i` + 2P + skip twins | $O(n^2)$ / $O(1)$ |
-| 16 | [`📄 LC 16: 3Sum Closest`](./01-two-pointers/problems/16-3sum-closest.md) | [`💻 16-3sum-closest.py`](./01-two-pointers/problems/16-3sum-closest.py) | Pin 1 + 2P | Minimize `abs(total - target)` | $O(n^2)$ / $O(1)$ |
-| 18 | [`📄 LC 18: 4Sum`](./01-two-pointers/problems/18-4sum.md) | [`💻 18-4sum.py`](./01-two-pointers/problems/18-4sum.py) | Pin 2 + 2P | Sort + 2 nested pins + 2P + skip twins | $O(n^3)$ / $O(1)$ |
-| 19 | [`📄 LC 19: Remove Nth Node From End`](./01-two-pointers/problems/19-remove-nth-node-from-end-of-list.md) | [`💻 19-remove-nth-node-from-end-of-list.py`](./01-two-pointers/problems/19-remove-nth-node-from-end-of-list.py) | Fixed Gap | Dummy head; advance `fast` by $N+1$, then walk both | $O(n)$ / $O(1)$ |
-| 26 | [`📄 LC 26: Remove Duplicates Sorted`](./01-two-pointers/problems/26-remove-duplicates-from-sorted-array.md) | [`💻 26-remove-duplicates-from-sorted-array.py`](./01-two-pointers/problems/26-remove-duplicates-from-sorted-array.py) | Scout & Stacker | Write when `nums[fast] != nums[slow]` | $O(n)$ / $O(1)$ |
-| 27 | [`📄 LC 27: Remove Element`](./01-two-pointers/problems/27-remove-element.md) | [`💻 27-remove-element.py`](./01-two-pointers/problems/27-remove-element.py) | Scout & Stacker | Keep `nums[fast] != val` at `nums[slow]` | $O(n)$ / $O(1)$ |
-| 42 | [`📄 LC 42: Trapping Rain Water`](./01-two-pointers/problems/42-trapping-rain-water.md) | [`💻 42-trapping-rain-water.py`](./01-two-pointers/problems/42-trapping-rain-water.py) | Rooftop Puddles | Process smaller side of `left_max` vs `right_max` | $O(n)$ / $O(1)$ |
-| 75 | [`📄 LC 75: Sort Colors`](./01-two-pointers/problems/75-sort-colors.md) | [`💻 75-sort-colors.py`](./01-two-pointers/problems/75-sort-colors.py) | **Dutch Flag** | 3-way partition; hold `mid` after swapping with `high` | $O(n)$ / $O(1)$ |
-| 80 | [`📄 LC 80: Remove Duplicates II`](./01-two-pointers/problems/80-remove-duplicates-from-sorted-array-ii.md) | [`💻 80-remove-duplicates-from-sorted-array-ii.py`](./01-two-pointers/problems/80-remove-duplicates-from-sorted-array-ii.py) | K-Lookback | Allow 2 copies: check `nums[fast] != nums[slow - 2]` | $O(n)$ / $O(1)$ |
-| 125 | [`📄 LC 125: Valid Palindrome`](./01-two-pointers/problems/125-valid-palindrome.md) | [`💻 125-valid-palindrome.py`](./01-two-pointers/problems/125-valid-palindrome.py) | Opposite Ends | Skip non-alnum; compare lowercased ends | $O(n)$ / $O(1)$ |
-| 167 | [`📄 LC 167: Two Sum II`](./01-two-pointers/problems/167-two-sum-ii-input-array-is-sorted.md) | [`💻 167-two-sum-ii-input-array-is-sorted.py`](./01-two-pointers/problems/167-two-sum-ii-input-array-is-sorted.py) | Toy Shelf | Too big $\implies R{-}{-}$; too small $\implies L{+}{+}$ | $O(n)$ / $O(1)$ |
-| 283 | [`📄 LC 283: Move Zeroes`](./01-two-pointers/problems/283-move-zeroes.md) | [`💻 283-move-zeroes.py`](./01-two-pointers/problems/283-move-zeroes.py) | Swap Stacker | Swap non-zero into `slow`, step `slow` right | $O(n)$ / $O(1)$ |
-| 344 | [`📄 LC 344: Reverse String`](./01-two-pointers/problems/344-reverse-string.md) | [`💻 344-reverse-string.py`](./01-two-pointers/problems/344-reverse-string.py) | Opposite Swap | Swap `s[L]` & `s[R]` inward until $L \ge R$ | $O(n)$ / $O(1)$ |
-| 345 | [`📄 LC 345: Reverse Vowels`](./01-two-pointers/problems/345-reverse-vowels-of-a-string.md) | [`💻 345-reverse-vowels-of-a-string.py`](./01-two-pointers/problems/345-reverse-vowels-of-a-string.py) | Vowel Swap | Move ends inward until both touch vowels, then swap | $O(n)$ / $O(n)$ |
-| 680 | [`📄 LC 680: Valid Palindrome II`](./01-two-pointers/problems/680-valid-palindrome-ii.md) | [`💻 680-valid-palindrome-ii.py`](./01-two-pointers/problems/680-valid-palindrome-ii.py) | 1-Delete | First mismatch $\implies$ check `s[L+1..R]` OR `s[L..R-1]` | $O(n)$ / $O(1)$ |
+| 11 | [`📄 LC 11: Container With Most Water`](./02-two-pointers/problems/11-container-with-most-water.md) | [`💻 11-container-with-most-water.py`](./02-two-pointers/problems/11-container-with-most-water.py) | Two Walls | Always move the **shorter** wall inward | $O(n)$ / $O(1)$ |
+| 15 | [`📄 LC 15: 3Sum`](./02-two-pointers/problems/15-3sum.md) | [`💻 15-3sum.py`](./02-two-pointers/problems/15-3sum.py) | Pin 1 + 2P | Sort + pin `i` + 2P + skip twins | $O(n^2)$ / $O(1)$ |
+| 16 | [`📄 LC 16: 3Sum Closest`](./02-two-pointers/problems/16-3sum-closest.md) | [`💻 16-3sum-closest.py`](./02-two-pointers/problems/16-3sum-closest.py) | Pin 1 + 2P | Minimize `abs(total - target)` | $O(n^2)$ / $O(1)$ |
+| 18 | [`📄 LC 18: 4Sum`](./02-two-pointers/problems/18-4sum.md) | [`💻 18-4sum.py`](./02-two-pointers/problems/18-4sum.py) | Pin 2 + 2P | Sort + 2 nested pins + 2P + skip twins | $O(n^3)$ / $O(1)$ |
+| 19 | [`📄 LC 19: Remove Nth Node From End`](./02-two-pointers/problems/19-remove-nth-node-from-end-of-list.md) | [`💻 19-remove-nth-node-from-end-of-list.py`](./02-two-pointers/problems/19-remove-nth-node-from-end-of-list.py) | Fixed Gap | Dummy head; advance `fast` by $N+1$, then walk both | $O(n)$ / $O(1)$ |
+| 26 | [`📄 LC 26: Remove Duplicates Sorted`](./02-two-pointers/problems/26-remove-duplicates-from-sorted-array.md) | [`💻 26-remove-duplicates-from-sorted-array.py`](./02-two-pointers/problems/26-remove-duplicates-from-sorted-array.py) | Scout & Stacker | Write when `nums[fast] != nums[slow]` | $O(n)$ / $O(1)$ |
+| 27 | [`📄 LC 27: Remove Element`](./02-two-pointers/problems/27-remove-element.md) | [`💻 27-remove-element.py`](./02-two-pointers/problems/27-remove-element.py) | Scout & Stacker | Keep `nums[fast] != val` at `nums[slow]` | $O(n)$ / $O(1)$ |
+| 42 | [`📄 LC 42: Trapping Rain Water`](./02-two-pointers/problems/42-trapping-rain-water.md) | [`💻 42-trapping-rain-water.py`](./02-two-pointers/problems/42-trapping-rain-water.py) | Rooftop Puddles | Process smaller side of `left_max` vs `right_max` | $O(n)$ / $O(1)$ |
+| 75 | [`📄 LC 75: Sort Colors`](./02-two-pointers/problems/75-sort-colors.md) | [`💻 75-sort-colors.py`](./02-two-pointers/problems/75-sort-colors.py) | **Dutch Flag** | 3-way partition; hold `mid` after swapping with `high` | $O(n)$ / $O(1)$ |
+| 80 | [`📄 LC 80: Remove Duplicates II`](./02-two-pointers/problems/80-remove-duplicates-from-sorted-array-ii.md) | [`💻 80-remove-duplicates-from-sorted-array-ii.py`](./02-two-pointers/problems/80-remove-duplicates-from-sorted-array-ii.py) | K-Lookback | Allow 2 copies: check `nums[fast] != nums[slow - 2]` | $O(n)$ / $O(1)$ |
+| 125 | [`📄 LC 125: Valid Palindrome`](./02-two-pointers/problems/125-valid-palindrome.md) | [`💻 125-valid-palindrome.py`](./02-two-pointers/problems/125-valid-palindrome.py) | Opposite Ends | Skip non-alnum; compare lowercased ends | $O(n)$ / $O(1)$ |
+| 167 | [`📄 LC 167: Two Sum II`](./02-two-pointers/problems/167-two-sum-ii-input-array-is-sorted.md) | [`💻 167-two-sum-ii-input-array-is-sorted.py`](./02-two-pointers/problems/167-two-sum-ii-input-array-is-sorted.py) | Toy Shelf | Too big $\implies R{-}{-}$; too small $\implies L{+}{+}$ | $O(n)$ / $O(1)$ |
+| 283 | [`📄 LC 283: Move Zeroes`](./02-two-pointers/problems/283-move-zeroes.md) | [`💻 283-move-zeroes.py`](./02-two-pointers/problems/283-move-zeroes.py) | Swap Stacker | Swap non-zero into `slow`, step `slow` right | $O(n)$ / $O(1)$ |
+| 344 | [`📄 LC 344: Reverse String`](./02-two-pointers/problems/344-reverse-string.md) | [`💻 344-reverse-string.py`](./02-two-pointers/problems/344-reverse-string.py) | Opposite Swap | Swap `s[L]` & `s[R]` inward until $L \ge R$ | $O(n)$ / $O(1)$ |
+| 345 | [`📄 LC 345: Reverse Vowels`](./02-two-pointers/problems/345-reverse-vowels-of-a-string.md) | [`💻 345-reverse-vowels-of-a-string.py`](./02-two-pointers/problems/345-reverse-vowels-of-a-string.py) | Vowel Swap | Move ends inward until both touch vowels, then swap | $O(n)$ / $O(n)$ |
+| 680 | [`📄 LC 680: Valid Palindrome II`](./02-two-pointers/problems/680-valid-palindrome-ii.md) | [`💻 680-valid-palindrome-ii.py`](./02-two-pointers/problems/680-valid-palindrome-ii.py) | 1-Delete | First mismatch $\implies$ check `s[L+1..R]` OR `s[L..R-1]` | $O(n)$ / $O(1)$ |
 
 ---
 
-### 04. Sliding Window
+### 03. Sliding Window
 
-> **Folder:** [📂 `02-sliding-window`](./02-sliding-window/README.md) | **Implemented:** 15 Problems
+> **Folder:** [📂 `03-sliding-window`](./03-sliding-window/README.md) | **Implemented:** 15 Problems
 > **Analogy Anchor:** Cardboard candy frame (+1 right, -1 left) & Hungry Caterpillar (eat right, shrink tail when tummy aches!).
 > **When NOT to Use:** Subarray sums containing **negative numbers** (shrinking left can increase the sum $\implies$ switch to **Prefix Sum + HashMap**!).
 
@@ -577,31 +499,27 @@ def max_profit_one_trade(prices: list[int]) -> int:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 3 | [`📄 LC 3: Longest Substring No Repeats`](./02-sliding-window/problems/3-longest-substring-without-repeating-characters.md) | [`💻 3-longest-substring-without-repeating-characters.py`](./02-sliding-window/problems/3-longest-substring-without-repeating-characters.py) | Longest Variable | Shrink `L` past duplicate (or jump via `last_seen`) | $O(n)$ / $O(k)$ |
-| 76 | [`📄 LC 76: Minimum Window Substring`](./02-sliding-window/problems/76-minimum-window-substring.md) | [`💻 76-minimum-window-substring.py`](./02-sliding-window/problems/76-minimum-window-substring.py) | Shortest Match | Track `have == need`; shrink while satisfied | $O(n)$ / $O(m)$ |
-| 121 | [`📄 LC 121: Buy & Sell Stock I`](./02-sliding-window/problems/121-best-time-to-buy-and-sell-stock.md) | [`💻 121-best-time-to-buy-and-sell-stock.py`](./02-sliding-window/problems/121-best-time-to-buy-and-sell-stock.py) | **Stock I** | Teleport `buy = sell` on cheaper day | $O(n)$ / $O(1)$ |
-| 209 | [`📄 LC 209: Minimum Size Subarray Sum`](./02-sliding-window/problems/209-minimum-size-subarray-sum.md) | [`💻 209-minimum-size-subarray-sum.py`](./02-sliding-window/problems/209-minimum-size-subarray-sum.py) | Shortest Variable | Record min **inside** `while curr_sum >= target` | $O(n)$ / $O(1)$ |
-| 438 | [`📄 LC 438: Find All Anagrams`](./02-sliding-window/problems/438-find-all-anagrams-in-a-string.md) | [`💻 438-find-all-anagrams-in-a-string.py`](./02-sliding-window/problems/438-find-all-anagrams-in-a-string.py) | Fixed Freq Match | Match 26-letter counts over fixed frame `len(p)` | $O(n)$ / $O(1)$ |
-| 567 | [`📄 LC 567: Permutation in String`](./02-sliding-window/problems/567-permutation-in-string.md) | [`💻 567-permutation-in-string.py`](./02-sliding-window/problems/567-permutation-in-string.py) | Fixed Freq Match | Return `True` when 26-char `matches == 26` | $O(n)$ / $O(1)$ |
-| 643 | [`📄 LC 643: Max Average Subarray I`](./02-sliding-window/problems/643-maximum-average-subarray-i.md) | [`💻 643-maximum-average-subarray-i.py`](./02-sliding-window/problems/643-maximum-average-subarray-i.py) | Fixed Frame | Track max sum of size `k`, divide by `k` at end | $O(n)$ / $O(1)$ |
-| 713 | [`📄 LC 713: Subarray Product < K`](./02-sliding-window/problems/713-subarray-product-less-than-k.md) | [`💻 713-subarray-product-less-than-k.py`](./02-sliding-window/problems/713-subarray-product-less-than-k.py) | Subarray Count | Divide out `nums[L]` while `prod >= k`; add `R - L + 1` | $O(n)$ / $O(1)$ |
-| 904 | [`📄 LC 904: Fruit Into Baskets`](./02-sliding-window/problems/904-fruit-into-baskets.md) | [`💻 904-fruit-into-baskets.py`](./02-sliding-window/problems/904-fruit-into-baskets.py) | At Most 2 Types | Shrink `L` while `len(baskets) > 2` | $O(n)$ / $O(1)$ |
-| 1004 | [`📄 LC 1004: Max Consecutive Ones III`](./02-sliding-window/problems/1004-max-consecutive-ones-iii.md) | [`💻 1004-max-consecutive-ones-iii.py`](./02-sliding-window/problems/1004-max-consecutive-ones-iii.py) | At Most K Zeros | Shrink `L` while zero count $> k$ | $O(n)$ / $O(1)$ |
-| 1343 | [`📄 LC 1343: Sub-arrays Size K >= Thresh`](./02-sliding-window/problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.md) | [`💻 1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.py`](./02-sliding-window/problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.py) | Fixed Frame | Check `win_sum >= k * threshold` | $O(n)$ / $O(1)$ |
-| 1456 | [`📄 LC 1456: Max Vowels in Substring K`](./02-sliding-window/problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length.md) | [`💻 1456-maximum-number-of-vowels-in-a-substring-of-given-length.py`](./02-sliding-window/problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length.py) | Fixed Frame | +1 if right is vowel, -1 if left leaving is vowel | $O(n)$ / $O(1)$ |
-| 1493 | [`📄 LC 1493: Longest 1s Delete 1`](./02-sliding-window/problems/1493-longest-subarray-of-1s-after-deleting-one-element.md) | [`💻 1493-longest-subarray-of-1s-after-deleting-one-element.py`](./02-sliding-window/problems/1493-longest-subarray-of-1s-after-deleting-one-element.py) | At Most 1 Zero | Same as `1004` with $k=1$; return `max(R - L)` | $O(n)$ / $O(1)$ |
-| 1876 | [`📄 LC 1876: Substrings Size 3 Distinct`](./02-sliding-window/problems/1876-substrings-of-size-three-with-distinct-characters.md) | [`💻 1876-substrings-of-size-three-with-distinct-characters.py`](./02-sliding-window/problems/1876-substrings-of-size-three-with-distinct-characters.py) | Fixed ($k=3$) | Check all 3 adjacent chars are distinct | $O(n)$ / $O(1)$ |
-| 2461 | [`📄 LC 2461: Max Sum Distinct Subarrays K`](./02-sliding-window/problems/2461-maximum-sum-of-distinct-subarrays-with-length-k.md) | [`💻 2461-maximum-sum-of-distinct-subarrays-with-length-k.py`](./02-sliding-window/problems/2461-maximum-sum-of-distinct-subarrays-with-length-k.py) | Fixed + Map | Valid frame only when `len(freq) == k` | $O(n)$ / $O(k)$ |
+| 3 | [`📄 LC 3: Longest Substring No Repeats`](./03-sliding-window/problems/3-longest-substring-without-repeating-characters.md) | [`💻 3-longest-substring-without-repeating-characters.py`](./03-sliding-window/problems/3-longest-substring-without-repeating-characters.py) | Longest Variable | Shrink `L` past duplicate (or jump via `last_seen`) | $O(n)$ / $O(k)$ |
+| 76 | [`📄 LC 76: Minimum Window Substring`](./03-sliding-window/problems/76-minimum-window-substring.md) | [`💻 76-minimum-window-substring.py`](./03-sliding-window/problems/76-minimum-window-substring.py) | Shortest Match | Track `have == need`; shrink while satisfied | $O(n)$ / $O(m)$ |
+| 121 | [`📄 LC 121: Buy & Sell Stock I`](./03-sliding-window/problems/121-best-time-to-buy-and-sell-stock.md) | [`💻 121-best-time-to-buy-and-sell-stock.py`](./03-sliding-window/problems/121-best-time-to-buy-and-sell-stock.py) | **Stock I** | Teleport `buy = sell` on cheaper day | $O(n)$ / $O(1)$ |
+| 209 | [`📄 LC 209: Minimum Size Subarray Sum`](./03-sliding-window/problems/209-minimum-size-subarray-sum.md) | [`💻 209-minimum-size-subarray-sum.py`](./03-sliding-window/problems/209-minimum-size-subarray-sum.py) | Shortest Variable | Record min **inside** `while curr_sum >= target` | $O(n)$ / $O(1)$ |
+| 438 | [`📄 LC 438: Find All Anagrams`](./03-sliding-window/problems/438-find-all-anagrams-in-a-string.md) | [`💻 438-find-all-anagrams-in-a-string.py`](./03-sliding-window/problems/438-find-all-anagrams-in-a-string.py) | Fixed Freq Match | Match 26-letter counts over fixed frame `len(p)` | $O(n)$ / $O(1)$ |
+| 567 | [`📄 LC 567: Permutation in String`](./03-sliding-window/problems/567-permutation-in-string.md) | [`💻 567-permutation-in-string.py`](./03-sliding-window/problems/567-permutation-in-string.py) | Fixed Freq Match | Return `True` when 26-char `matches == 26` | $O(n)$ / $O(1)$ |
+| 643 | [`📄 LC 643: Max Average Subarray I`](./03-sliding-window/problems/643-maximum-average-subarray-i.md) | [`💻 643-maximum-average-subarray-i.py`](./03-sliding-window/problems/643-maximum-average-subarray-i.py) | Fixed Frame | Track max sum of size `k`, divide by `k` at end | $O(n)$ / $O(1)$ |
+| 713 | [`📄 LC 713: Subarray Product < K`](./03-sliding-window/problems/713-subarray-product-less-than-k.md) | [`💻 713-subarray-product-less-than-k.py`](./03-sliding-window/problems/713-subarray-product-less-than-k.py) | Subarray Count | Divide out `nums[L]` while `prod >= k`; add `R - L + 1` | $O(n)$ / $O(1)$ |
+| 904 | [`📄 LC 904: Fruit Into Baskets`](./03-sliding-window/problems/904-fruit-into-baskets.md) | [`💻 904-fruit-into-baskets.py`](./03-sliding-window/problems/904-fruit-into-baskets.py) | At Most 2 Types | Shrink `L` while `len(baskets) > 2` | $O(n)$ / $O(1)$ |
+| 1004 | [`📄 LC 1004: Max Consecutive Ones III`](./03-sliding-window/problems/1004-max-consecutive-ones-iii.md) | [`💻 1004-max-consecutive-ones-iii.py`](./03-sliding-window/problems/1004-max-consecutive-ones-iii.py) | At Most K Zeros | Shrink `L` while zero count $> k$ | $O(n)$ / $O(1)$ |
+| 1343 | [`📄 LC 1343: Sub-arrays Size K >= Thresh`](./03-sliding-window/problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.md) | [`💻 1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.py`](./03-sliding-window/problems/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.py) | Fixed Frame | Check `win_sum >= k * threshold` | $O(n)$ / $O(1)$ |
+| 1456 | [`📄 LC 1456: Max Vowels in Substring K`](./03-sliding-window/problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length.md) | [`💻 1456-maximum-number-of-vowels-in-a-substring-of-given-length.py`](./03-sliding-window/problems/1456-maximum-number-of-vowels-in-a-substring-of-given-length.py) | Fixed Frame | +1 if right is vowel, -1 if left leaving is vowel | $O(n)$ / $O(1)$ |
+| 1493 | [`📄 LC 1493: Longest 1s Delete 1`](./03-sliding-window/problems/1493-longest-subarray-of-1s-after-deleting-one-element.md) | [`💻 1493-longest-subarray-of-1s-after-deleting-one-element.py`](./03-sliding-window/problems/1493-longest-subarray-of-1s-after-deleting-one-element.py) | At Most 1 Zero | Same as `1004` with $k=1$; return `max(R - L)` | $O(n)$ / $O(1)$ |
+| 1876 | [`📄 LC 1876: Substrings Size 3 Distinct`](./03-sliding-window/problems/1876-substrings-of-size-three-with-distinct-characters.md) | [`💻 1876-substrings-of-size-three-with-distinct-characters.py`](./03-sliding-window/problems/1876-substrings-of-size-three-with-distinct-characters.py) | Fixed ($k=3$) | Check all 3 adjacent chars are distinct | $O(n)$ / $O(1)$ |
+| 2461 | [`📄 LC 2461: Max Sum Distinct Subarrays K`](./03-sliding-window/problems/2461-maximum-sum-of-distinct-subarrays-with-length-k.md) | [`💻 2461-maximum-sum-of-distinct-subarrays-with-length-k.py`](./03-sliding-window/problems/2461-maximum-sum-of-distinct-subarrays-with-length-k.py) | Fixed + Map | Valid frame only when `len(freq) == k` | $O(n)$ / $O(k)$ |
 
 ---
 
-## Block 2: Pointer Mastery & Smart Searching
+### 04. Fast & Slow Pointers
 
----
-
-### 05. Fast & Slow Pointers
-
-> **Folder:** [📂 `03-fast-slow-pointers`](./03-fast-slow-pointers/README.md) | **Implemented:** 4 Problems
+> **Folder:** [📂 `04-fast-slow-pointers`](./04-fast-slow-pointers/README.md) | **Implemented:** 4 Problems
 > **Analogy Anchor:** 🐢 Tortoise (1x) & 🐇 Hare (2x) — Hare hits 100% when Tortoise hits 50%; on a loop, Hare closes the gap by 1 per turn.
 > **When NOT to Use:** Plain arrays (middle is just `arr[len(arr) // 2]`!) unless `O(1)` space duplicate detection is forced (`287`).
 
@@ -664,16 +582,98 @@ def find_duplicate(nums: list[int]) -> int:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 141 | [`📄 LC 141: Linked List Cycle`](./03-fast-slow-pointers/problems/141-linked-list-cycle.md) | [`💻 141-linked-list-cycle.py`](./03-fast-slow-pointers/problems/141-linked-list-cycle.py) | **Floyd's Phase 1** | Collision $\implies$ cycle; `None` $\implies$ no cycle | $O(n)$ / $O(1)$ |
-| 142 | [`📄 LC 142: Linked List Cycle II`](./03-fast-slow-pointers/problems/142-linked-list-cycle-ii.md) | [`💻 142-linked-list-cycle-ii.py`](./03-fast-slow-pointers/problems/142-linked-list-cycle-ii.py) | **Floyd's Phase 2** | Reset `slow = head`, walk 1x + 1x $\implies$ Gate ($A = C$) | $O(n)$ / $O(1)$ |
-| 287 | [`📄 LC 287: Find Duplicate Number`](./03-fast-slow-pointers/problems/287-find-the-duplicate-number.md) | [`💻 287-find-the-duplicate-number.py`](./03-fast-slow-pointers/problems/287-find-the-duplicate-number.py) | Implicit Cycle | Follow `x = nums[x]`; Floyd's Gate = duplicate | $O(n)$ / $O(1)$ |
-| 876 | [`📄 LC 876: Middle of Linked List`](./03-fast-slow-pointers/problems/876-middle-of-the-linked-list.md) | [`💻 876-middle-of-the-linked-list.py`](./03-fast-slow-pointers/problems/876-middle-of-the-linked-list.py) | 50% Midpoint | When `fast` hits tail, `slow` is at midpoint | $O(n)$ / $O(1)$ |
+| 141 | [`📄 LC 141: Linked List Cycle`](./04-fast-slow-pointers/problems/141-linked-list-cycle.md) | [`💻 141-linked-list-cycle.py`](./04-fast-slow-pointers/problems/141-linked-list-cycle.py) | **Floyd's Phase 1** | Collision $\implies$ cycle; `None` $\implies$ no cycle | $O(n)$ / $O(1)$ |
+| 142 | [`📄 LC 142: Linked List Cycle II`](./04-fast-slow-pointers/problems/142-linked-list-cycle-ii.md) | [`💻 142-linked-list-cycle-ii.py`](./04-fast-slow-pointers/problems/142-linked-list-cycle-ii.py) | **Floyd's Phase 2** | Reset `slow = head`, walk 1x + 1x $\implies$ Gate ($A = C$) | $O(n)$ / $O(1)$ |
+| 287 | [`📄 LC 287: Find Duplicate Number`](./04-fast-slow-pointers/problems/287-find-the-duplicate-number.md) | [`💻 287-find-the-duplicate-number.py`](./04-fast-slow-pointers/problems/287-find-the-duplicate-number.py) | Implicit Cycle | Follow `x = nums[x]`; Floyd's Gate = duplicate | $O(n)$ / $O(1)$ |
+| 876 | [`📄 LC 876: Middle of Linked List`](./04-fast-slow-pointers/problems/876-middle-of-the-linked-list.md) | [`💻 876-middle-of-the-linked-list.py`](./04-fast-slow-pointers/problems/876-middle-of-the-linked-list.py) | 50% Midpoint | When `fast` hits tail, `slow` is at midpoint | $O(n)$ / $O(1)$ |
+
+---
+
+### 05. Prefix Sum
+
+> **Folder:** [📂 `05-prefix-sum`](./05-prefix-sum/README.md) | **Implemented:** 1 Problem *(+ LC 560 in HashMap)*
+> **Analogy Anchor:** Piggy bank nightly total notebook (`prefix[R+1] - prefix[L]`) & Two Flashlights in a dark hallway (`left_beam * right_beam`).
+> **When NOT to Use:** If the array keeps **changing/updating** between queries (rewriting the whole notebook costs $O(N)$ per update — use Segment Tree / Fenwick Tree instead).
+
+#### 📝 Pseudocode & Clean Algorithms to Revise
+
+**Sample 1: Piggy Bank Notebook (Static Range Sum in $O(1)$)**
+```text
+PSEUDOCODE:
+1. Build prefix array of length N + 1 with prefix[0] = 0 (Day 0!).
+2. For each index i: prefix[i + 1] = prefix[i] + nums[i].
+3. Sum of slice [L .. R] = prefix[R + 1] - prefix[L].
+```
+```python
+def build_prefix(nums: list[int]) -> list[int]:
+    prefix = [0] * (len(nums) + 1)
+    for i, x in enumerate(nums):
+        prefix[i + 1] = prefix[i] + x
+    return prefix
+
+def range_sum(prefix: list[int], left: int, right: int) -> int:
+    return prefix[right + 1] - prefix[left]
+```
+
+**Sample 2: Prefix Sum + HashMap (`560. Subarray Sum Equals K` — Works with NEGATIVES!)**
+```text
+PSEUDOCODE:
+1. Seed past_totals = {0: 1}  (CRITICAL: handles subarrays starting at index 0!)
+2. Walk each number x:
+       running_total += x
+       count += past_totals.get(running_total - k, 0)
+       past_totals[running_total] += 1
+```
+```python
+def subarray_sum_equals_k(nums: list[int], k: int) -> int:
+    past_totals = {0: 1}
+    running_total = 0
+    count = 0
+
+    for x in nums:
+        running_total += x
+        count += past_totals.get(running_total - k, 0)
+        past_totals[running_total] = past_totals.get(running_total, 0) + 1
+
+    return count
+```
+
+**Sample 3: Two Flashlights — No Division, $O(1)$ Extra Space (`238. Product of Array Except Self`)**
+```python
+def product_except_self(nums: list[int]) -> list[int]:
+    n = len(nums)
+    result = [1] * n
+
+    # Pass 1: Left flashlight (product of everyone strictly to the left)
+    left_beam = 1
+    for i in range(n):
+        result[i] = left_beam
+        left_beam *= nums[i]
+
+    # Pass 2: Right flashlight (multiply by everyone strictly to the right)
+    right_beam = 1
+    for i in range(n - 1, -1, -1):
+        result[i] *= right_beam
+        right_beam *= nums[i]
+
+    return result
+```
+
+#### 📂 Repo Problem Index (1 Problem)
+
+| # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
+| :-: | :--- | :--- | :--- | :--- | :-: |
+| 238 | [`📄 LC 238: Product of Array Except Self`](./05-prefix-sum/problems/238-product-of-array-except-self.md) | [`💻 238-product-of-array-except-self.py`](./05-prefix-sum/problems/238-product-of-array-except-self.py) | Two Flashlights | Left-to-right prefix into `res`, right-to-left suffix multiply | $O(n)$ / $O(1)$ |
+
+---
+
+## Block 2: Smart Searching, Intervals & Greedy
 
 ---
 
 ### 06. Binary Search
 
-> **Folder:** [📂 `03-binary-search`](./03-binary-search/README.md) | **Implemented:** 5 Problems
+> **Folder:** [📂 `06-binary-search`](./06-binary-search/README.md) | **Implemented:** 5 Problems
 > **Analogy Anchor:** Rip dictionary in half, or find the VERY FIRST glowing lightbulb in `[❌, ❌, ❌, ✅, ✅, ✅]`.
 > **When NOT to Use:** Unsorted data with no monotonic `[False...True]` split, or Linked Lists (no random middle jump!).
 
@@ -755,17 +755,17 @@ def search_rotated(nums: list[int], target: int) -> int:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 35 | [`📄 LC 35: Search Insert Position`](./03-binary-search/problems/35-search-insert-position.md) | [`💻 35-search-insert-position.py`](./03-binary-search/problems/35-search-insert-position.py) | Lightbulb Boundary | First `nums[mid] >= target`; `L` lands on insert spot | $O(\log n)$ / $O(1)$ |
-| 69 | [`📄 LC 69: Sqrt(x)`](./03-binary-search/problems/69-sqrtx.md) | [`💻 69-sqrtx.py`](./03-binary-search/problems/69-sqrtx.py) | Answer Space | Last `mid` where `mid * mid <= x` | $O(\log x)$ / $O(1)$ |
-| 374 | [`📄 LC 374: Guess Number`](./03-binary-search/problems/374-guess-number-higher-or-lower.md) | [`💻 374-guess-number-higher-or-lower.py`](./03-binary-search/problems/374-guess-number-higher-or-lower.py) | Interactive BS | Halve `[1..n]` using `-1` / `1` feedback | $O(\log n)$ / $O(1)$ |
-| 704 | [`📄 LC 704: Binary Search`](./03-binary-search/problems/704-binary-search.md) | [`💻 704-binary-search.py`](./03-binary-search/problems/704-binary-search.py) | Exact Match | Textbook `while L <= R` halving | $O(\log n)$ / $O(1)$ |
-| 1351 | [`📄 LC 1351: Count Negatives Matrix`](./03-binary-search/problems/1351-count-negative-numbers-in-a-sorted-matrix.md) | [`💻 1351-count-negative-numbers-in-a-sorted-matrix.py`](./03-binary-search/problems/1351-count-negative-numbers-in-a-sorted-matrix.py) | Staircase / Row BS | Walk staircase from top-right or BS per row | $O(m+n)$ / $O(1)$ |
+| 35 | [`📄 LC 35: Search Insert Position`](./06-binary-search/problems/35-search-insert-position.md) | [`💻 35-search-insert-position.py`](./06-binary-search/problems/35-search-insert-position.py) | Lightbulb Boundary | First `nums[mid] >= target`; `L` lands on insert spot | $O(\log n)$ / $O(1)$ |
+| 69 | [`📄 LC 69: Sqrt(x)`](./06-binary-search/problems/69-sqrtx.md) | [`💻 69-sqrtx.py`](./06-binary-search/problems/69-sqrtx.py) | Answer Space | Last `mid` where `mid * mid <= x` | $O(\log x)$ / $O(1)$ |
+| 374 | [`📄 LC 374: Guess Number`](./06-binary-search/problems/374-guess-number-higher-or-lower.md) | [`💻 374-guess-number-higher-or-lower.py`](./06-binary-search/problems/374-guess-number-higher-or-lower.py) | Interactive BS | Halve `[1..n]` using `-1` / `1` feedback | $O(\log n)$ / $O(1)$ |
+| 704 | [`📄 LC 704: Binary Search`](./06-binary-search/problems/704-binary-search.md) | [`💻 704-binary-search.py`](./06-binary-search/problems/704-binary-search.py) | Exact Match | Textbook `while L <= R` halving | $O(\log n)$ / $O(1)$ |
+| 1351 | [`📄 LC 1351: Count Negatives Matrix`](./06-binary-search/problems/1351-count-negative-numbers-in-a-sorted-matrix.md) | [`💻 1351-count-negative-numbers-in-a-sorted-matrix.py`](./06-binary-search/problems/1351-count-negative-numbers-in-a-sorted-matrix.py) | Staircase / Row BS | Walk staircase from top-right or BS per row | $O(m+n)$ / $O(1)$ |
 
 ---
 
 ### 07. Intervals
 
-> **Folder:** [📂 `11-intervals`](./11-intervals/README.md) | **Core Revision Pattern**
+> **Folder:** [📂 `07-intervals`](./07-intervals/README.md) | **Core Revision Pattern**
 > **Analogy Anchor:** Always sort messy sticky notes first! **Start-sort** to merge, **End-sort** for Activity Selection, **+1 / -1 Door Clicker** for Sweep Line.
 > **Boundary Trap:** Does `[1, 3]` touching `[3, 5]` clash? **Merge (`56`):** YES, glue them (`<=`). **Meeting Rooms / Activity Selection (`253`, `435`):** NO, reuse room (`>=` is fine; Sweep Line puts `-1` BEFORE `+1` on ties!).
 
@@ -832,7 +832,7 @@ def min_meeting_rooms(intervals: list[list[int]]) -> int:
 
 ### 08. Greedy
 
-> **Folder:** [📂 `10-greedy`](./10-greedy/README.md) | **Core Revision Pattern**
+> **Folder:** [📂 `08-greedy`](./08-greedy/README.md) | **Core Revision Pattern**
 > **Analogy Anchor:** Grab the best-looking choice RIGHT NOW—**unless** you can invent an **Alien Coins (`[1, 3, 4]` for `6`)** counter-example!
 > **When NOT to Use:** Anytime a greedy choice today can trap your future self (like `322. Coin Change`, `0/1 Knapsack`, or `House Robber` $\implies$ use **Dynamic Programming**!).
 
@@ -896,7 +896,7 @@ def min_jumps(nums: list[int]) -> int:
 ```
 
 #### 📂 Must-Revise Problems
-`455. Assign Cookies` | `122. Buy & Sell Stock II` | `53. Maximum Subarray` (**Kadane's** — in `09-dynamic-programming/`) | `55. Jump Game` | `45. Jump Game II` | `134. Gas Station` | `135. Candy`
+`455. Assign Cookies` | `122. Buy & Sell Stock II` | `53. Maximum Subarray` (**Kadane's** — in `16-dynamic-programming/`) | `55. Jump Game` | `45. Jump Game II` | `134. Gas Station` | `135. Candy`
 
 ---
 
@@ -906,7 +906,7 @@ def min_jumps(nums: list[int]) -> int:
 
 ### 09. Monotonic Stack & Deque
 
-> **Folder:** [📂 `06-monotonic-stack`](./06-monotonic-stack/README.md) | **Implemented:** 6 Problems
+> **Folder:** [📂 `09-monotonic-stack`](./09-monotonic-stack/README.md) | **Implemented:** 6 Problems
 > **Analogy Anchor:** Waiting bench where newcomers resolve and pop weaker folks (**answers happen AT POP TIME!**); VIP Clubhouse Deque has 2 doors for sliding window max.
 > **Two Golden Rules:** (1) **Always store INDICES** on the stack, not values! (2) **Decreasing stack** finds **Next GREATER**; **Increasing stack** finds **Next SMALLER**.
 
@@ -992,18 +992,18 @@ def max_sliding_window(nums: list[int], k: int) -> list[int]:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 84 | [`📄 LC 84: Largest Rectangle Histogram`](./06-monotonic-stack/problems/84-largest-rectangle-in-histogram.md) | [`💻 84-largest-rectangle-in-histogram.py`](./06-monotonic-stack/problems/84-largest-rectangle-in-histogram.py) | Increasing Stack | Left wall = `stack[-1]`, Right = `i`; append `[0]` | $O(n)$ / $O(n)$ |
-| 239 | [`📄 LC 239: Sliding Window Maximum`](./06-monotonic-stack/problems/239-sliding-window-maximum.md) | [`💻 239-sliding-window-maximum.py`](./06-monotonic-stack/problems/239-sliding-window-maximum.py) | **Monotonic Deque** | Front `dq[0]` is always current window max | $O(n)$ / $O(k)$ |
-| 496 | [`📄 LC 496: Next Greater Element I`](./06-monotonic-stack/problems/496-next-greater-element-i.md) | [`💻 496-next-greater-element-i.py`](./06-monotonic-stack/problems/496-next-greater-element-i.py) | Decreasing Stack | Map `popped -> current` on pop | $O(n+m)$ / $O(n)$ |
-| 503 | [`📄 LC 503: Next Greater Element II`](./06-monotonic-stack/problems/503-next-greater-element-ii.md) | [`💻 503-next-greater-element-ii.py`](./06-monotonic-stack/problems/503-next-greater-element-ii.py) | Circular Stack | Loop `2 * n` via `i % n`; push only on 1st lap | $O(n)$ / $O(n)$ |
-| 739 | [`📄 LC 739: Daily Temperatures`](./06-monotonic-stack/problems/739-daily-temperatures.md) | [`💻 739-daily-temperatures.py`](./06-monotonic-stack/problems/739-daily-temperatures.py) | Index Stack | Wait days = `today - popped_day` | $O(n)$ / $O(n)$ |
-| 901 | [`📄 LC 901: Online Stock Span`](./06-monotonic-stack/problems/901-online-stock-span.md) | [`💻 901-online-stock-span.py`](./06-monotonic-stack/problems/901-online-stock-span.py) | Pair Stack | Store `(price, span)`; absorb spans of popped `<= price` | $O(1)$ am. / $O(n)$ |
+| 84 | [`📄 LC 84: Largest Rectangle Histogram`](./09-monotonic-stack/problems/84-largest-rectangle-in-histogram.md) | [`💻 84-largest-rectangle-in-histogram.py`](./09-monotonic-stack/problems/84-largest-rectangle-in-histogram.py) | Increasing Stack | Left wall = `stack[-1]`, Right = `i`; append `[0]` | $O(n)$ / $O(n)$ |
+| 239 | [`📄 LC 239: Sliding Window Maximum`](./09-monotonic-stack/problems/239-sliding-window-maximum.md) | [`💻 239-sliding-window-maximum.py`](./09-monotonic-stack/problems/239-sliding-window-maximum.py) | **Monotonic Deque** | Front `dq[0]` is always current window max | $O(n)$ / $O(k)$ |
+| 496 | [`📄 LC 496: Next Greater Element I`](./09-monotonic-stack/problems/496-next-greater-element-i.md) | [`💻 496-next-greater-element-i.py`](./09-monotonic-stack/problems/496-next-greater-element-i.py) | Decreasing Stack | Map `popped -> current` on pop | $O(n+m)$ / $O(n)$ |
+| 503 | [`📄 LC 503: Next Greater Element II`](./09-monotonic-stack/problems/503-next-greater-element-ii.md) | [`💻 503-next-greater-element-ii.py`](./09-monotonic-stack/problems/503-next-greater-element-ii.py) | Circular Stack | Loop `2 * n` via `i % n`; push only on 1st lap | $O(n)$ / $O(n)$ |
+| 739 | [`📄 LC 739: Daily Temperatures`](./09-monotonic-stack/problems/739-daily-temperatures.md) | [`💻 739-daily-temperatures.py`](./09-monotonic-stack/problems/739-daily-temperatures.py) | Index Stack | Wait days = `today - popped_day` | $O(n)$ / $O(n)$ |
+| 901 | [`📄 LC 901: Online Stock Span`](./09-monotonic-stack/problems/901-online-stock-span.md) | [`💻 901-online-stock-span.py`](./09-monotonic-stack/problems/901-online-stock-span.py) | Pair Stack | Store `(price, span)`; absorb spans of popped `<= price` | $O(1)$ am. / $O(n)$ |
 
 ---
 
 ### 10. Heap / Priority Queue
 
-> **Folder:** [📂 `12-heap-priority-queue`](./12-heap-priority-queue/README.md) | **Core Revision Pattern**
+> **Folder:** [📂 `10-heap-priority-queue`](./10-heap-priority-queue/README.md) | **Core Revision Pattern**
 > **Analogy Anchor:** Hospital ER Triage Board; **K Largest $\implies$ MIN-Heap of size $K$** (bouncer kicks out smallest!); **Median $\implies$ Balanced Seesaw** (Max-Heap left + Min-Heap right).
 > **Python Note:** `heapq` is a **Min-Heap**! For a Max-Heap, negate values (`-x`) on push and pop. **Floyd's `heapq.heapify(arr)`** builds a heap in **$O(N)$** time!
 
@@ -1081,72 +1081,9 @@ def merge_k_lists(lists):
 
 ---
 
-### 11. Trie (Prefix Tree)
+### 11. Bit Manipulation
 
-> **Folder:** [📂 `14-trie`](./14-trie/README.md) | **Core Revision Pattern**
-> **Analogy Anchor:** Shared letter hallways starting at a Lobby — ALWAYS mark word endings with a **⭐ Gold Star (`is_end = True`)** so `"ca"` doesn't falsely match `"cat"`!
-> **When NOT to Use:** If you ONLY need exact full-word membership checks (no prefixes, no wildcards, no grid pruning) $\implies$ just use a plain `set()`!
-
-#### 📝 Pseudocode & Clean Algorithms to Revise
-
-**Sample 1: Standard Trie (`208. Implement Trie`)**
-```python
-class TrieNode:
-    def __init__(self):
-        self.doors = {}                   # char -> TrieNode
-        self.is_end = False               # Gold Star flag!
-
-class Trie:
-    def __init__(self):
-        self.root = TrieNode()
-
-    def insert(self, word: str) -> None:
-        curr = self.root
-        for ch in word:
-            if ch not in curr.doors:
-                curr.doors[ch] = TrieNode()
-            curr = curr.doors[ch]
-        curr.is_end = True
-
-    def search(self, word: str) -> bool:
-        node = self._walk(word)
-        return node is not None and node.is_end
-
-    def startsWith(self, prefix: str) -> bool:
-        return self._walk(prefix) is not None
-
-    def _walk(self, text: str):
-        curr = self.root
-        for ch in text:
-            if ch not in curr.doors:
-                return None
-            curr = curr.doors[ch]
-        return curr
-```
-
-**Sample 2: Wildcard `.` Cloning DFS (`211. Add and Search Words`)**
-```python
-def search_wildcard(node: TrieNode, word: str, i: int = 0) -> bool:
-    if i == len(word):
-        return node.is_end
-
-    ch = word[i]
-    if ch == ".":                         # Try EVERY open door in this room!
-        return any(search_wildcard(nxt, word, i + 1) for nxt in node.doors.values())
-
-    if ch not in node.doors:
-        return False
-    return search_wildcard(node.doors[ch], word, i + 1)
-```
-
-#### 📂 Must-Revise Problems
-`208. Implement Trie` | `211. Design Add and Search Words` (Wildcard DFS) | `648. Replace Words` | `212. Word Search II` (Grid DFS + Trie Pruning)
-
----
-
-### 12. Bit Manipulation
-
-> **Folder:** [📂 `15-bit-manipulation`](./15-bit-manipulation/README.md) | **Core Revision Pattern**
+> **Folder:** [📂 `11-bit-manipulation`](./11-bit-manipulation/README.md) | **Core Revision Pattern**
 > **Analogy Anchor:** Row of ON/OFF light switches (`1` / `0`).
 
 #### 🏆 Named Tricks & Core Identities to Memorize
@@ -1191,9 +1128,9 @@ def count_bits(n: int) -> list[int]:
 
 ---
 
-### 13. BFS / Level-Order
+### 12. BFS / Level-Order
 
-> **Folder:** [📂 `07-bfs-level-order`](./07-bfs-level-order/README.md) | **Implemented:** 9 Problems
+> **Folder:** [📂 `12-bfs-level-order`](./12-bfs-level-order/README.md) | **Implemented:** 9 Problems
 > **Analogy Anchor:** Pond ripples via a fair FIFO Queue — **freeze `len(q)`** per ring, **mark visited ON PUSH** (never on pop!), and for **Multi-Source BFS**, drop ALL starting pebbles at $t = 0$!
 > **When NOT to Use:** Roads with **different weights/tolls** $\implies$ switch to **Dijkstra's Algorithm**!
 
@@ -1272,21 +1209,21 @@ def multi_source_bfs(grid: list[list[int]]) -> int:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 102 | [`📄 LC 102: Tree Level Order`](./07-bfs-level-order/problems/102-binary-tree-level-order-traversal.md) | [`💻 102-binary-tree-level-order-traversal.py`](./07-bfs-level-order/problems/102-binary-tree-level-order-traversal.py) | Tree Rings | Snapshot `len(q)` per floor | $O(n)$ / $O(n)$ |
-| 103 | [`📄 LC 103: Zigzag Level Order`](./07-bfs-level-order/problems/103-binary-tree-zigzag-level-order-traversal.md) | [`💻 103-binary-tree-zigzag-level-order-traversal.py`](./07-bfs-level-order/problems/103-binary-tree-zigzag-level-order-traversal.py) | Alternating Rings | Flip odd rings backward | $O(n)$ / $O(n)$ |
-| 127 | [`📄 LC 127: Word Ladder`](./07-bfs-level-order/problems/127-word-ladder.md) | [`💻 127-word-ladder.py`](./07-bfs-level-order/problems/127-word-ladder.py) | State-Space BFS | Wildcard map `h*t -> [hit, hot]` + shortest BFS | $O(M^2 N)$ / $O(M^2 N)$ |
-| 199 | [`📄 LC 199: Tree Right Side View`](./07-bfs-level-order/problems/199-binary-tree-right-side-view.md) | [`💻 199-binary-tree-right-side-view.py`](./07-bfs-level-order/problems/199-binary-tree-right-side-view.py) | Last-of-Ring | Keep only the last node in each ring | $O(n)$ / $O(n)$ |
-| 433 | [`📄 LC 433: Min Genetic Mutation`](./07-bfs-level-order/problems/433-minimum-genetic-mutation.md) | [`💻 433-minimum-genetic-mutation.py`](./07-bfs-level-order/problems/433-minimum-genetic-mutation.py) | State-Space BFS | Mutate 1 gene (`A/C/G/T`) in bank; shortest BFS | $O(NL)$ / $O(N)$ |
-| 542 | [`📄 LC 542: 01 Matrix`](./07-bfs-level-order/problems/542-01-matrix.md) | [`💻 542-01-matrix.py`](./07-bfs-level-order/problems/542-01-matrix.py) | **Multi-Source** | Seed ALL `0`s at dist `0`; ripple into `1`s | $O(mn)$ / $O(mn)$ |
-| 637 | [`📄 LC 637: Average of Levels`](./07-bfs-level-order/problems/637-average-of-levels-in-binary-tree.md) | [`💻 637-average-of-levels-in-binary-tree.py`](./07-bfs-level-order/problems/637-average-of-levels-in-binary-tree.py) | Ring Aggregation | `sum(ring) / len(ring)` per floor | $O(n)$ / $O(n)$ |
-| 994 | [`📄 LC 994: Rotting Oranges`](./07-bfs-level-order/problems/994-rotting-oranges.md) | [`💻 994-rotting-oranges.py`](./07-bfs-level-order/problems/994-rotting-oranges.py) | **Multi-Source** | Seed ALL `2`s at $t=0$; verify `fresh == 0` | $O(mn)$ / $O(mn)$ |
-| 1765 | [`📄 LC 1765: Map of Highest Peak`](./07-bfs-level-order/problems/1765-map-of-highest-peak.md) | [`💻 1765-map-of-highest-peak.py`](./07-bfs-level-order/problems/1765-map-of-highest-peak.py) | **Multi-Source** | Seed ALL water cells at height `0` | $O(mn)$ / $O(mn)$ |
+| 102 | [`📄 LC 102: Tree Level Order`](./12-bfs-level-order/problems/102-binary-tree-level-order-traversal.md) | [`💻 102-binary-tree-level-order-traversal.py`](./12-bfs-level-order/problems/102-binary-tree-level-order-traversal.py) | Tree Rings | Snapshot `len(q)` per floor | $O(n)$ / $O(n)$ |
+| 103 | [`📄 LC 103: Zigzag Level Order`](./12-bfs-level-order/problems/103-binary-tree-zigzag-level-order-traversal.md) | [`💻 103-binary-tree-zigzag-level-order-traversal.py`](./12-bfs-level-order/problems/103-binary-tree-zigzag-level-order-traversal.py) | Alternating Rings | Flip odd rings backward | $O(n)$ / $O(n)$ |
+| 127 | [`📄 LC 127: Word Ladder`](./12-bfs-level-order/problems/127-word-ladder.md) | [`💻 127-word-ladder.py`](./12-bfs-level-order/problems/127-word-ladder.py) | State-Space BFS | Wildcard map `h*t -> [hit, hot]` + shortest BFS | $O(M^2 N)$ / $O(M^2 N)$ |
+| 199 | [`📄 LC 199: Tree Right Side View`](./12-bfs-level-order/problems/199-binary-tree-right-side-view.md) | [`💻 199-binary-tree-right-side-view.py`](./12-bfs-level-order/problems/199-binary-tree-right-side-view.py) | Last-of-Ring | Keep only the last node in each ring | $O(n)$ / $O(n)$ |
+| 433 | [`📄 LC 433: Min Genetic Mutation`](./12-bfs-level-order/problems/433-minimum-genetic-mutation.md) | [`💻 433-minimum-genetic-mutation.py`](./12-bfs-level-order/problems/433-minimum-genetic-mutation.py) | State-Space BFS | Mutate 1 gene (`A/C/G/T`) in bank; shortest BFS | $O(NL)$ / $O(N)$ |
+| 542 | [`📄 LC 542: 01 Matrix`](./12-bfs-level-order/problems/542-01-matrix.md) | [`💻 542-01-matrix.py`](./12-bfs-level-order/problems/542-01-matrix.py) | **Multi-Source** | Seed ALL `0`s at dist `0`; ripple into `1`s | $O(mn)$ / $O(mn)$ |
+| 637 | [`📄 LC 637: Average of Levels`](./12-bfs-level-order/problems/637-average-of-levels-in-binary-tree.md) | [`💻 637-average-of-levels-in-binary-tree.py`](./12-bfs-level-order/problems/637-average-of-levels-in-binary-tree.py) | Ring Aggregation | `sum(ring) / len(ring)` per floor | $O(n)$ / $O(n)$ |
+| 994 | [`📄 LC 994: Rotting Oranges`](./12-bfs-level-order/problems/994-rotting-oranges.md) | [`💻 994-rotting-oranges.py`](./12-bfs-level-order/problems/994-rotting-oranges.py) | **Multi-Source** | Seed ALL `2`s at $t=0$; verify `fresh == 0` | $O(mn)$ / $O(mn)$ |
+| 1765 | [`📄 LC 1765: Map of Highest Peak`](./12-bfs-level-order/problems/1765-map-of-highest-peak.md) | [`💻 1765-map-of-highest-peak.py`](./12-bfs-level-order/problems/1765-map-of-highest-peak.py) | **Multi-Source** | Seed ALL water cells at height `0` | $O(mn)$ / $O(mn)$ |
 
 ---
 
-### 14. DFS & Backtracking
+### 13. DFS & Backtracking
 
-> **Folder:** [📂 `08-dfs-backtracking`](./08-dfs-backtracking/README.md) | **Implemented:** 4 Problems
+> **Folder:** [📂 `13-dfs-backtracking`](./13-dfs-backtracking/README.md) | **Implemented:** 4 Problems
 > **Analogy Anchor:** Lazy Manager (delegate subtrees to left/right helpers) & Dressing Room Backtracking (**1. Choose $\to$ 2. Explore $\to$ 3. Undo (`pop`)**).
 > **#1 Bug to Never Make:** Always append a **COPY** (`res.append(path[:])`), never the raw `path` list!
 
@@ -1363,18 +1300,81 @@ def permute(nums: list[int]) -> list[list[int]]:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 104 | [`📄 LC 104: Max Depth of Tree`](./08-dfs-backtracking/problems/104-maximum-depth-of-binary-tree.md) | [`💻 104-maximum-depth-of-binary-tree.py`](./08-dfs-backtracking/problems/104-maximum-depth-of-binary-tree.py) | Bottom-Up DFS | `1 + max(height(L), height(R))` | $O(n)$ / $O(h)$ |
-| 110 | [`📄 LC 110: Balanced Binary Tree`](./08-dfs-backtracking/problems/110-balanced-binary-tree.md) | [`💻 110-balanced-binary-tree.py`](./08-dfs-backtracking/problems/110-balanced-binary-tree.py) | Early-Exit DFS | Return `-1` upward the instant `abs(L - R) > 1` | $O(n)$ / $O(h)$ |
-| 112 | [`📄 LC 112: Path Sum`](./08-dfs-backtracking/problems/112-path-sum.md) | [`💻 112-path-sum.py`](./08-dfs-backtracking/problems/112-path-sum.py) | Top-Down DFS | Subtract `node.val` down; check `rem == val` at leaf | $O(n)$ / $O(h)$ |
-| 543 | [`📄 LC 543: Diameter of Tree`](./08-dfs-backtracking/problems/543-diameter-of-binary-tree.md) | [`💻 543-diameter-of-binary-tree.py`](./08-dfs-backtracking/problems/543-diameter-of-binary-tree.py) | Bottom-Up Global | Bend through node = `L + R`; return `1 + max(L, R)` | $O(n)$ / $O(h)$ |
+| 104 | [`📄 LC 104: Max Depth of Tree`](./13-dfs-backtracking/problems/104-maximum-depth-of-binary-tree.md) | [`💻 104-maximum-depth-of-binary-tree.py`](./13-dfs-backtracking/problems/104-maximum-depth-of-binary-tree.py) | Bottom-Up DFS | `1 + max(height(L), height(R))` | $O(n)$ / $O(h)$ |
+| 110 | [`📄 LC 110: Balanced Binary Tree`](./13-dfs-backtracking/problems/110-balanced-binary-tree.md) | [`💻 110-balanced-binary-tree.py`](./13-dfs-backtracking/problems/110-balanced-binary-tree.py) | Early-Exit DFS | Return `-1` upward the instant `abs(L - R) > 1` | $O(n)$ / $O(h)$ |
+| 112 | [`📄 LC 112: Path Sum`](./13-dfs-backtracking/problems/112-path-sum.md) | [`💻 112-path-sum.py`](./13-dfs-backtracking/problems/112-path-sum.py) | Top-Down DFS | Subtract `node.val` down; check `rem == val` at leaf | $O(n)$ / $O(h)$ |
+| 543 | [`📄 LC 543: Diameter of Tree`](./13-dfs-backtracking/problems/543-diameter-of-binary-tree.md) | [`💻 543-diameter-of-binary-tree.py`](./13-dfs-backtracking/problems/543-diameter-of-binary-tree.py) | Bottom-Up Global | Bend through node = `L + R`; return `1 + max(L, R)` | $O(n)$ / $O(h)$ |
 
 *(Backtracking Must-Revises: `78. Subsets`, `46. Permutations`, `39. Combination Sum`, `79. Word Search`, `51. N-Queens`)*
 
 ---
 
+### 14. Trie (Prefix Tree)
+
+> **Folder:** [📂 `14-trie`](./14-trie/README.md) | **Core Revision Pattern**
+> **Analogy Anchor:** Shared letter hallways starting at a Lobby — ALWAYS mark word endings with a **⭐ Gold Star (`is_end = True`)** so `"ca"` doesn't falsely match `"cat"`!
+> **When NOT to Use:** If you ONLY need exact full-word membership checks (no prefixes, no wildcards, no grid pruning) $\implies$ just use a plain `set()`!
+
+#### 📝 Pseudocode & Clean Algorithms to Revise
+
+**Sample 1: Standard Trie (`208. Implement Trie`)**
+```python
+class TrieNode:
+    def __init__(self):
+        self.doors = {}                   # char -> TrieNode
+        self.is_end = False               # Gold Star flag!
+
+class Trie:
+    def __init__(self):
+        self.root = TrieNode()
+
+    def insert(self, word: str) -> None:
+        curr = self.root
+        for ch in word:
+            if ch not in curr.doors:
+                curr.doors[ch] = TrieNode()
+            curr = curr.doors[ch]
+        curr.is_end = True
+
+    def search(self, word: str) -> bool:
+        node = self._walk(word)
+        return node is not None and node.is_end
+
+    def startsWith(self, prefix: str) -> bool:
+        return self._walk(prefix) is not None
+
+    def _walk(self, text: str):
+        curr = self.root
+        for ch in text:
+            if ch not in curr.doors:
+                return None
+            curr = curr.doors[ch]
+        return curr
+```
+
+**Sample 2: Wildcard `.` Cloning DFS (`211. Add and Search Words`)**
+```python
+def search_wildcard(node: TrieNode, word: str, i: int = 0) -> bool:
+    if i == len(word):
+        return node.is_end
+
+    ch = word[i]
+    if ch == ".":                         # Try EVERY open door in this room!
+        return any(search_wildcard(nxt, word, i + 1) for nxt in node.doors.values())
+
+    if ch not in node.doors:
+        return False
+    return search_wildcard(node.doors[ch], word, i + 1)
+```
+
+#### 📂 Must-Revise Problems
+`208. Implement Trie` | `211. Design Add and Search Words` (Wildcard DFS) | `648. Replace Words` | `212. Word Search II` (Grid DFS + Trie Pruning)
+
+---
+
 ### 15. Graph Patterns
 
-> **Folder:** [📂 `13-graph-patterns`](./13-graph-patterns/README.md) | **Core Revision Pattern**
+> **Folder:** [📂 `15-graph-patterns`](./15-graph-patterns/README.md) | **Core Revision Pattern**
 > **Analogy Anchor:** 4 named superpowers — **Flood Fill** (sink islands), **Kahn's** (recipe `in_degree == 0`), **Union-Find** (team captains), **Dijkstra's** (toll-road Min-Heap GPS!).
 
 #### 🏆 All 5 Named Graph Algorithms at a Glance
@@ -1484,7 +1484,7 @@ def dijkstra(adj: dict[int, list[tuple[int, int]]], start: int) -> dict[int, int
 
 ### 16. Dynamic Programming
 
-> **Folder:** [📂 `09-dynamic-programming`](./09-dynamic-programming/README.md) | **Implemented:** 1 Problem *(+ Core DP Families)*
+> **Folder:** [📂 `16-dynamic-programming`](./16-dynamic-programming/README.md) | **Implemented:** 1 Problem *(+ Core DP Families)*
 > **Analogy Anchor:** Lazy Genius's Sticky-Note Wall — never solve the same subproblem twice!
 
 #### 🏆 The 4-Step Recipe to Crack ANY DP Problem (Fill Before Coding!)
@@ -1555,12 +1555,11 @@ def longest_common_subsequence(s1: str, s2: str) -> int:
 
 | # | Problem (.md) | Solution (.py) | Sub-Pattern | Key Invariant | Time / Space |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| 53 | [`📄 LC 53: Maximum Subarray`](./09-dynamic-programming/problems/53-maximum-subarray.md) | [`💻 53-maximum-subarray.py`](./09-dynamic-programming/problems/53-maximum-subarray.py) | **Kadane's 1D DP** | Drop negative backpack: `curr = max(x, curr + x)` | $O(n)$ / $O(1)$ |
+| 53 | [`📄 LC 53: Maximum Subarray`](./16-dynamic-programming/problems/53-maximum-subarray.md) | [`💻 53-maximum-subarray.py`](./16-dynamic-programming/problems/53-maximum-subarray.py) | **Kadane's 1D DP** | Drop negative backpack: `curr = max(x, curr + x)` | $O(n)$ / $O(1)$ |
 
 *(Core DP Must-Revises: `70. Climbing Stairs`, `198. House Robber`, `322. Coin Change`, `300. LIS`, `139. Word Break`, `62. Unique Paths`, `416. Partition Equal Subset Sum`, `1143. LCS`, `72. Edit Distance`)*
 
 ---
-
 ## ⚡ 4. Interactive 20-Question Active-Recall Quiz
 
 Test your pattern-recognition reflexes **before clicking**!
@@ -1672,18 +1671,18 @@ Test your pattern-recognition reflexes **before clicking**!
 | Pattern | Typical Time | Typical Space | Plain-English Reason |
 | :--- | :---: | :---: | :--- |
 | **HashMap / Frequency Map** | $O(N)$ | $O(N)$ | Empty crate once ($N$), buy up to $N$ weighing scales |
-| **Prefix Sum** | $O(N)$ build / $O(1)$ query | $O(N)$ *(or $O(1)$ in-place)* | Write nightly piggy-bank totals once; 1 subtraction per query |
 | **Two Pointers** | $O(N)$ *(3Sum $O(N^2)$, 4Sum $O(N^3)$)* | $O(1)$ | Hands move inward and never walk backward — zero extra crates |
 | **Sliding Window** | $O(N)$ | $O(1)$ or $O(K)$ | Caterpillar head (`R`) & tail (`L`) each touch every spot at most once ($\le 2N$) |
 | **Fast & Slow (Floyd's)** | $O(N)$ | $O(1)$ | Hare closes gap by 1 per turn; only 2 runner variables |
+| **Prefix Sum** | $O(N)$ build / $O(1)$ query | $O(N)$ *(or $O(1)$ in-place)* | Write nightly piggy-bank totals once; 1 subtraction per query |
 | **Binary Search** | $O(\log N)$ | $O(1)$ | Chopping 1,000,000 in half takes only 20 chops! |
 | **Intervals** | $O(N \log N)$ | $O(N)$ | Sorting the messy sticky notes dominates the cost |
 | **Greedy / Kadane's** | $O(N)$ *(or $O(N \log N)$ if sorted)* | $O(1)$ | Single forward pass, tracking 1–2 running variables |
 | **Monotonic Stack / Deque** | $O(N)$ | $O(N)$ *(Deque: $O(K)$)* | Every item sits on the bench once & pops at most once ($\le 2N$) |
 | **Heap (Top-K / Push-Pop)** | $O(N \log K)$ / $O(\log N)$ | $O(K)$ / $O(N)$ | Bubble through pyramid of height $\log K$; Floyd's `heapify` is $O(N)$! |
-| **Trie** | $O(L)$ per word | $O(\text{Total Chars})$ | Only walks $L$ letter doors, regardless of dictionary size |
 | **Bit Manipulation** | $O(1)$ or $O(N)$ | $O(1)$ | Flips switches in-place (Kernighan loops only for set `1`-bits!) |
 | **BFS / Tree DFS** | $O(V + E)$ *(Tree: $O(N)$)* | $O(V)$ *(DFS stack: $O(H)$)* | Touches every room and hallway once |
 | **Backtracking** | $O(N \cdot 2^N)$ or $O(N \cdot N!)$ | $O(N)$ call stack | Explores every branch of the dressing-room decision tree |
+| **Trie** | $O(L)$ per word | $O(\text{Total Chars})$ | Only walks $L$ letter doors, regardless of dictionary size |
 | **Graphs (Kahn's / DSU / Dijkstra)** | $O(V+E)$ / $O(E\,\alpha(V))$ / $O((V+E)\log V)$ | $O(V + E)$ | Kahn's linear; DSU near-$O(1)$ per union; Dijkstra uses Min-Heap |
 | **Dynamic Programming** | $(\text{\# Sticky Notes}) \times (\text{Work per Note})$ | $O(N)$ or $O(M \cdot N)$ | 1D = $O(N)$ (often $O(1)$ space!); Coin Change = $O(A \cdot C)$; 2D = $O(M \cdot N)$ |

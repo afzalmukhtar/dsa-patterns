@@ -1,4 +1,4 @@
-# 09. Dynamic Programming (DP)
+# 16. Dynamic Programming (DP)
 
 > **Think of it like this:** Dynamic Programming sounds scary, but it is literally just **ONE tiny superpower**: **"NEVER solve the exact same math problem twice — write the answer on a sticky note and reuse it!"**
 
@@ -99,7 +99,7 @@ $$\text{dp}[i] = \max(\text{dp}[i - 1], \ \text{cash}[i] + \text{dp}[i - 2])$$
 
 ## 3. Story 3: Revenge on the Alien Coins Trap! (`322. Coin Change`)
 
-Remember the **Alien Coins `[ 1¢, 3¢, 4¢ ]`** for target **`6¢`** that **BROKE Greedy** in `10-greedy/README.md`? (Greedy picked `4 + 1 + 1 = 3` coins instead of `3 + 3 = 2` coins!)
+Remember the **Alien Coins `[ 1¢, 3¢, 4¢ ]`** for target **`6¢`** that **BROKE Greedy** in `08-greedy/README.md`? (Greedy picked `4 + 1 + 1 = 3` coins instead of `3 + 3 = 2` coins!)
 
 **Watch DP crush it effortlessly!**
 Fill a table from `0¢` up to `6¢` where `dp[amt]` = **"Fewest coins to make `amt`!"**
@@ -131,7 +131,7 @@ Compare two words like `"ace"` and `"abcde"` letter by letter:
 * **Letters DON'T match:** Skip 1 letter from word1 OR skip 1 letter from word2 — keep whichever is bigger (`max(top, left)`)!
 
 ### Bonus Spotlight: Kadane's Algorithm (`53. Maximum Subarray` — In Your Repo!)
-Remember **Kadane's Algorithm** from `10-greedy/README.md`? It is ALSO the cleanest **1D DP** in history!
+Remember **Kadane's Algorithm** from `08-greedy/README.md`? It is ALSO the cleanest **1D DP** in history!
 * **State:** `dp[i]` = best subarray sum **ending right at spot `i`**.
 * **Transition:** Either start fresh at `nums[i]`, or extend the previous best `dp[i-1] + nums[i]`!
   $$\text{dp}[i] = \max(\text{nums}[i], \ \text{dp}[i - 1] + \text{nums}[i])$$

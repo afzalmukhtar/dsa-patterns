@@ -40,32 +40,32 @@ Follow this exact flow whenever teaching a pattern or generating a `README.md`:
 ## Patterns to Cover (Progressive Easy -> Hard Order)
 
 ### Block 1: Core Foundations (Start Here!)
-1. **HashMap / Frequency Map** (`05-hashmap-frequency-map`) — *Includes Boyer-Moore Voting*
-2. **Prefix Sum** (`04-prefix-sum`) — *Includes Prefix Sum + HashMap combo*
-3. **Two Pointers** (`01-two-pointers`) — *Includes Dutch National Flag, 2Sum -> 3Sum -> 4Sum, Water problems*
-4. **Sliding Window** (`02-sliding-window`) — *Fixed, Variable, & Buy/Sell Stock I*
+1. **HashMap / Frequency Map** (`01-hashmap-frequency-map`) — *Includes Boyer-Moore Voting*
+2. **Two Pointers** (`02-two-pointers`) — *Includes Dutch National Flag, 2Sum -> 3Sum -> 4Sum, Water problems*
+3. **Sliding Window** (`03-sliding-window`) — *Fixed, Variable, & Buy/Sell Stock I*
+4. **Fast & Slow Pointers** (`04-fast-slow-pointers`) — *Floyd's Cycle-Finding Algorithm*
+5. **Prefix Sum** (`05-prefix-sum`) — *Fixes Sliding Window negatives via HashMap; Two Flashlights*
 
-### Block 2: Pointer Mastery & Smart Searching
-5. **Fast & Slow Pointers** (`03-fast-slow-pointers`) — *Floyd's Cycle-Finding Algorithm*
-6. **Binary Search & Variations** (`03-binary-search`) — *Exact match, boundary switch-point, answer space*
-7. **Intervals** (`11-intervals`) — *Merge, Activity Selection, Sweep Line*
-8. **Greedy** (`10-greedy`) — *Includes Stock II, Kadane's Algorithm, & when Greedy fails*
+### Block 2: Smart Searching, Intervals & Greedy
+6. **Binary Search & Variations** (`06-binary-search`) — *Exact match, boundary switch-point, answer space*
+7. **Intervals** (`07-intervals`) — *Merge, Activity Selection, Sweep Line*
+8. **Greedy** (`08-greedy`) — *Includes Stock II, Kadane's Algorithm, & Alien Coins trap*
 
 ### Block 3: Specialized Structures & Bits
-9. **Monotonic Stack & Deque** (`06-monotonic-stack`) — *Next Greater/Smaller, Histogram, Sliding Window Max*
-10. **Heap / Priority Queue** (`12-heap-priority-queue`) — *Top-K, Two-Heaps Median, K-Way Merge, Floyd's `heapify`*
-11. **Trie (Prefix Tree)** (`14-trie`) — *Prefix lookup, wildcards, grid pruning*
-12. **Bit Manipulation** (`15-bit-manipulation`) — *XOR Twin Eraser, Brian Kernighan's `n & (n - 1)`*
+9. **Monotonic Stack & Deque** (`09-monotonic-stack`) — *Next Greater/Smaller, Histogram, Sliding Window Max*
+10. **Heap / Priority Queue** (`10-heap-priority-queue`) — *Top-K, Two-Heaps Median, K-Way Merge, Floyd's `heapify`*
+11. **Bit Manipulation** (`11-bit-manipulation`) — *XOR Twin Eraser, Brian Kernighan's `n & (n - 1)`*
 
 ### Block 4: Trees, Graphs & Optimization (Hardest)
-13. **BFS / Level-Order Traversal** (`07-bfs-level-order`) — *Tree rings, Multi-Source Grid BFS, Unweighted Shortest Path*
-14. **DFS & Backtracking** (`08-dfs-backtracking`) — *Top-Down & Bottom-Up Tree DFS; Choose -> Explore -> Undo*
-15. **Graph Patterns** (`13-graph-patterns`) — *Taught in four sequential sub-sessions (Do NOT introduce all four at once; master one before moving to the next):*
+12. **BFS / Level-Order Traversal** (`12-bfs-level-order`) — *Tree rings, Multi-Source Grid BFS, Unweighted Shortest Path*
+13. **DFS & Backtracking** (`13-dfs-backtracking`) — *Top-Down & Bottom-Up Tree DFS; Choose -> Explore -> Undo*
+14. **Trie (Prefix Tree)** (`14-trie`) — *Prefix lookup, wildcards, grid pruning*
+15. **Graph Patterns** (`15-graph-patterns`) — *Taught in four sequential sub-sessions (Do NOT introduce all four at once; master one before moving to the next):*
     - **15A.** Flood Fill & BFS on Graphs (Islands & Unweighted Shortest Path)
     - **15B.** Topological Sort (Kahn's Algorithm)
     - **15C.** Union-Find (Disjoint Set Union — Path Compression & Rank)
     - **15D.** Dijkstra's Algorithm (Weighted Shortest Path — plus when Bellman-Ford/MST apply)
-16. **Dynamic Programming** (`09-dynamic-programming`) — *1D -> Knapsack/Coin Change -> 2D Grids & Strings*
+16. **Dynamic Programming** (`16-dynamic-programming`) — *1D -> Knapsack/Coin Change -> 2D Grids & Strings*
 
 ---
 

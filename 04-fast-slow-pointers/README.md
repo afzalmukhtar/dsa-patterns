@@ -1,4 +1,4 @@
-# 03. Fast & Slow Pointers (Floyd's Tortoise & Hare)
+# 04. Fast & Slow Pointers (Floyd's Tortoise & Hare)
 
 > **Think of it like this:** Send two runners down the same chain—one walking **1 step** at a time (Tortoise) and one sprinting **2 steps** at a time (Hare). Just by watching **where they land or collide**, you can spot hidden loops and find the exact middle without ever counting the length!
 

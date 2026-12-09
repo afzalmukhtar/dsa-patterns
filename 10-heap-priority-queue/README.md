@@ -1,4 +1,4 @@
-# 12. Heap / Priority Queue
+# 10. Heap / Priority Queue
 
 > **Think of it like this:** A normal grocery line serves whoever arrived first. A **Heap** is a **Hospital ER Triage Board** — no matter who walks through the door, the **most urgent (smallest or biggest)** person ALWAYS floats straight to the #1 spot!
 
@@ -210,7 +210,7 @@ class MedianFinder:
 1. **1046. Last Stone Weight** (Easy) — *Max-Heap negative-sign trick*
 2. **703. Kth Largest Element in a Stream** (Easy) — *Tiny VIP Table of size `k`*
 3. **215. Kth Largest Element in an Array** (Medium) — *Classic Top-K Min-Heap*
-4. **347. Top K Frequent Elements** (Medium — in `05-hashmap-frequency-map/`) — *Weighing scales + VIP Table!*
+4. **347. Top K Frequent Elements** (Medium — in `01-hashmap-frequency-map/`) — *Weighing scales + VIP Table!*
 5. **973. K Closest Points to Origin** (Medium) — *K Smallest → Max-Heap of size `k`!*
 6. **621. Task Scheduler** (Medium) — *Max-Heap + cooldown queue*
 7. **23. Merge K Sorted Lists** (Hard) — *K-Way Merge lunch lines!*

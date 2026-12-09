@@ -1,4 +1,4 @@
-# 13. Graph Patterns (Islands, Kahn's, Union-Find, & Dijkstra's)
+# 15. Graph Patterns (Islands, Kahn's, Union-Find, & Dijkstra's)
 
 > **Think of it like this:** A **Graph** is simply **dots (cities/people/classes)** connected by **lines (roads/friendships/rules)**. Once you learn **4 famous named superpowers**, almost every graph problem on earth instantly clicks!
 

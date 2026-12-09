@@ -1,4 +1,4 @@
-# 04. Prefix Sum
+# 05. Prefix Sum
 
 > **Think of it like this:** Instead of recounting the same pile of coins over and over again, keep a **running total notebook** so you can find the sum of *any* middle stretch with **one tiny subtraction**!
 
@@ -349,7 +349,7 @@ def subarray_sum_equals_k(nums: list[int], k: int) -> int:
 ## 6. Your Practice Ladder (Easy → Hard)
 
 1. [238. Product of Array Except Self](./problems/238-product-of-array-except-self.md) — *Left Flashlight pass + Right Flashlight pass*
-2. [560. Subarray Sum Equals K](../05-hashmap-frequency-map/problems/560-subarray-sum-equals-k.md) — *Piggy Bank Notebook + HashMap memory*
+2. [560. Subarray Sum Equals K](../01-hashmap-frequency-map/problems/560-subarray-sum-equals-k.md) — *Piggy Bank Notebook + HashMap memory*
 
 *(Great bonus practice to add later: `303. Range Sum Query`, `724. Find Pivot Index`, `525. Contiguous Array`)*
 
